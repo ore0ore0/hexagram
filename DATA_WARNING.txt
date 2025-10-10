@@ -1,0 +1,3 @@
+Full 64-hexagram dataset was not found in this environment.
+A minimal sample (Hexagram 1) was included so the app runs.
+If you have your full JSON, replace src/data/hexagrams_i18n_public_with_yao.json.

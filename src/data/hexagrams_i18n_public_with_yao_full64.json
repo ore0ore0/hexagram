@@ -1,0 +1,3384 @@
+[
+  {
+    "no": 1,
+    "key": "乾-乾",
+    "nameHan": "乾",
+    "nameKo": "건",
+    "nameKo_long": "중천건",
+    "titleEn": "",
+    "theme_en": "Creative drive; leadership; initiative",
+    "theme_ko": "창조적 추진력; 리더십; 선도",
+    "judgment_en": "Act in accord with the time; begin things; keep standards high.",
+    "judgment_ko": "때에 맞게 행동하라· 새 일을 시작하라· 기준을 높게 지켜라.",
+    "image_en": "Heaven above, Heaven below.",
+    "image_ko": "위 하늘, 아래 하늘.",
+    "keywords_en": [
+      "Creative drive",
+      "leadership",
+      "initiative"
+    ],
+    "keywords_ko": [
+      "창조적 추진력",
+      "리더십",
+      "선도"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Creative drive) Start modestly; set a clean intention.",
+      "(Creative drive) Align resources; avoid hurry.",
+      "(Creative drive) Commit steadily; correct small drift.",
+      "(Creative drive) Face the test; refine your method.",
+      "(Creative drive) Hold center; serve the bigger aim.",
+      "(Creative drive) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(창조적 추진력) 작게 시작하고 의도를 분명히 하라.",
+      "(창조적 추진력) 자원을 정돈하고 서두르지 말라.",
+      "(창조적 추진력) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(창조적 추진력) 시험을 직면하고 방법을 다듬어라.",
+      "(창조적 추진력) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(창조적 추진력) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 2,
+    "key": "坤-坤",
+    "nameHan": "坤",
+    "nameKo": "곤",
+    "nameKo_long": "중지곤",
+    "titleEn": "",
+    "theme_en": "Receptivity; support; patience",
+    "theme_ko": "수용성; 지원; 인내",
+    "judgment_en": "Yield to what is right; cultivate steadiness; let outcomes ripen.",
+    "judgment_ko": "옳음에 따르라· 평정함을 기르라· 결실을 기다리라.",
+    "image_en": "Earth above, Earth below.",
+    "image_ko": "위 땅, 아래 땅.",
+    "keywords_en": [
+      "Receptivity",
+      "support",
+      "patience"
+    ],
+    "keywords_ko": [
+      "수용성",
+      "지원",
+      "인내"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Receptivity) Start modestly; set a clean intention.",
+      "(Receptivity) Align resources; avoid hurry.",
+      "(Receptivity) Commit steadily; correct small drift.",
+      "(Receptivity) Face the test; refine your method.",
+      "(Receptivity) Hold center; serve the bigger aim.",
+      "(Receptivity) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(수용성) 작게 시작하고 의도를 분명히 하라.",
+      "(수용성) 자원을 정돈하고 서두르지 말라.",
+      "(수용성) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(수용성) 시험을 직면하고 방법을 다듬어라.",
+      "(수용성) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(수용성) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 3,
+    "key": "坎-震",
+    "nameHan": "屯",
+    "nameKo": "준",
+    "nameKo_long": "수뢰준",
+    "titleEn": "",
+    "theme_en": "Sprouting under pressure",
+    "theme_ko": "압박 속의 발아",
+    "judgment_en": "Make order from chaos; seek guidance; build scaffolding for growth.",
+    "judgment_ko": "혼란을 질서로 바꾸라· 조언을 구하라· 성장을 위한 틀을 세우라.",
+    "image_en": "Water above, Thunder below.",
+    "image_ko": "위 물, 아래 우레.",
+    "keywords_en": [
+      "Sprouting under pressure"
+    ],
+    "keywords_ko": [
+      "압박 속의 발아"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Sprouting under pressure) Start modestly; set a clean intention.",
+      "(Sprouting under pressure) Align resources; avoid hurry.",
+      "(Sprouting under pressure) Commit steadily; correct small drift.",
+      "(Sprouting under pressure) Face the test; refine your method.",
+      "(Sprouting under pressure) Hold center; serve the bigger aim.",
+      "(Sprouting under pressure) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(압박 속의 발아) 작게 시작하고 의도를 분명히 하라.",
+      "(압박 속의 발아) 자원을 정돈하고 서두르지 말라.",
+      "(압박 속의 발아) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(압박 속의 발아) 시험을 직면하고 방법을 다듬어라.",
+      "(압박 속의 발아) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(압박 속의 발아) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 4,
+    "key": "艮-坎",
+    "nameHan": "蒙",
+    "nameKo": "몽",
+    "nameKo_long": "산수몽",
+    "titleEn": "",
+    "theme_en": "Youthful ignorance; learning",
+    "theme_ko": "미숙함; 학습",
+    "judgment_en": "Ask questions; set boundaries; educate before you act.",
+    "judgment_ko": "질문하라· 경계를 정하라· 행동 전에 배워라.",
+    "image_en": "Mountain above, Water below.",
+    "image_ko": "위 산, 아래 물.",
+    "keywords_en": [
+      "Youthful ignorance",
+      "learning"
+    ],
+    "keywords_ko": [
+      "미숙함",
+      "학습"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Youthful ignorance) Start modestly; set a clean intention.",
+      "(Youthful ignorance) Align resources; avoid hurry.",
+      "(Youthful ignorance) Commit steadily; correct small drift.",
+      "(Youthful ignorance) Face the test; refine your method.",
+      "(Youthful ignorance) Hold center; serve the bigger aim.",
+      "(Youthful ignorance) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(미숙함) 작게 시작하고 의도를 분명히 하라.",
+      "(미숙함) 자원을 정돈하고 서두르지 말라.",
+      "(미숙함) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(미숙함) 시험을 직면하고 방법을 다듬어라.",
+      "(미숙함) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(미숙함) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 5,
+    "key": "坎-乾",
+    "nameHan": "需",
+    "nameKo": "수",
+    "nameKo_long": "수천수",
+    "titleEn": "",
+    "theme_en": "Waiting with trust",
+    "theme_ko": "믿고 기다림",
+    "judgment_en": "Prepare quietly; conserve energy; the moment to advance will arrive.",
+    "judgment_ko": "조용히 준비하라· 기력을 아껴라· 나아갈 때가 온다.",
+    "image_en": "Water above, Heaven below.",
+    "image_ko": "위 물, 아래 하늘.",
+    "keywords_en": [
+      "Waiting with trust"
+    ],
+    "keywords_ko": [
+      "믿고 기다림"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Waiting with trust) Start modestly; set a clean intention.",
+      "(Waiting with trust) Align resources; avoid hurry.",
+      "(Waiting with trust) Commit steadily; correct small drift.",
+      "(Waiting with trust) Face the test; refine your method.",
+      "(Waiting with trust) Hold center; serve the bigger aim.",
+      "(Waiting with trust) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(믿고 기다림) 작게 시작하고 의도를 분명히 하라.",
+      "(믿고 기다림) 자원을 정돈하고 서두르지 말라.",
+      "(믿고 기다림) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(믿고 기다림) 시험을 직면하고 방법을 다듬어라.",
+      "(믿고 기다림) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(믿고 기다림) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 6,
+    "key": "乾-坎",
+    "nameHan": "訟",
+    "nameKo": "송",
+    "nameKo_long": "천수송",
+    "titleEn": "",
+    "theme_en": "Contention; dispute",
+    "theme_ko": "분쟁; 다툼",
+    "judgment_en": "Clarify facts; avoid stubbornness; resolve at the proper forum.",
+    "judgment_ko": "사실을 분명히 하라· 완고함을 피하라· 올바른 절차로 해결하라.",
+    "image_en": "Heaven above, Water below.",
+    "image_ko": "위 하늘, 아래 물.",
+    "keywords_en": [
+      "Contention",
+      "dispute"
+    ],
+    "keywords_ko": [
+      "분쟁",
+      "다툼"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Contention) Start modestly; set a clean intention.",
+      "(Contention) Align resources; avoid hurry.",
+      "(Contention) Commit steadily; correct small drift.",
+      "(Contention) Face the test; refine your method.",
+      "(Contention) Hold center; serve the bigger aim.",
+      "(Contention) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(분쟁) 작게 시작하고 의도를 분명히 하라.",
+      "(분쟁) 자원을 정돈하고 서두르지 말라.",
+      "(분쟁) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(분쟁) 시험을 직면하고 방법을 다듬어라.",
+      "(분쟁) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(분쟁) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 7,
+    "key": "坤-坎",
+    "nameHan": "師",
+    "nameKo": "사",
+    "nameKo_long": "지수사",
+    "titleEn": "",
+    "theme_en": "Collective discipline",
+    "theme_ko": "집단적 규율",
+    "judgment_en": "Organize people with a clear goal; reward integrity; lead by example.",
+    "judgment_ko": "명확한 목표로 사람을 조직하라· 성실함을 보상하라· 모범으로 이끌라.",
+    "image_en": "Earth above, Water below.",
+    "image_ko": "위 땅, 아래 물.",
+    "keywords_en": [
+      "Collective discipline"
+    ],
+    "keywords_ko": [
+      "집단적 규율"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Collective discipline) Start modestly; set a clean intention.",
+      "(Collective discipline) Align resources; avoid hurry.",
+      "(Collective discipline) Commit steadily; correct small drift.",
+      "(Collective discipline) Face the test; refine your method.",
+      "(Collective discipline) Hold center; serve the bigger aim.",
+      "(Collective discipline) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(집단적 규율) 작게 시작하고 의도를 분명히 하라.",
+      "(집단적 규율) 자원을 정돈하고 서두르지 말라.",
+      "(집단적 규율) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(집단적 규율) 시험을 직면하고 방법을 다듬어라.",
+      "(집단적 규율) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(집단적 규율) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 8,
+    "key": "坎-坤",
+    "nameHan": "比",
+    "nameKo": "비",
+    "nameKo_long": "수지비",
+    "titleEn": "",
+    "theme_en": "Seeking union; alliance",
+    "theme_ko": "결속 추구; 동맹",
+    "judgment_en": "Join with those of shared intent; commit openly; maintain fidelity.",
+    "judgment_ko": "뜻이 같은 이들과 결속하라· 공개적으로 헌신하라· 충성을 지켜라.",
+    "image_en": "Water above, Earth below.",
+    "image_ko": "위 물, 아래 땅.",
+    "keywords_en": [
+      "Seeking union",
+      "alliance"
+    ],
+    "keywords_ko": [
+      "결속 추구",
+      "동맹"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Seeking union) Start modestly; set a clean intention.",
+      "(Seeking union) Align resources; avoid hurry.",
+      "(Seeking union) Commit steadily; correct small drift.",
+      "(Seeking union) Face the test; refine your method.",
+      "(Seeking union) Hold center; serve the bigger aim.",
+      "(Seeking union) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(결속 추구) 작게 시작하고 의도를 분명히 하라.",
+      "(결속 추구) 자원을 정돈하고 서두르지 말라.",
+      "(결속 추구) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(결속 추구) 시험을 직면하고 방법을 다듬어라.",
+      "(결속 추구) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(결속 추구) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 9,
+    "key": "巽-乾",
+    "nameHan": "小畜",
+    "nameKo": "소축",
+    "nameKo_long": "풍천소축",
+    "titleEn": "",
+    "theme_en": "Small accumulation; restraint",
+    "theme_ko": "소축적; 절제",
+    "judgment_en": "Nurture small gains; keep to modest means; avoid forcing outcomes.",
+    "judgment_ko": "작은 성과를 키워라· 겸손한 방법을 지켜라· 결과를 억지로 만들지 말라.",
+    "image_en": "Wind above, Heaven below.",
+    "image_ko": "위 바람, 아래 하늘.",
+    "keywords_en": [
+      "Small accumulation",
+      "restraint"
+    ],
+    "keywords_ko": [
+      "소축적",
+      "절제"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Small accumulation) Start modestly; set a clean intention.",
+      "(Small accumulation) Align resources; avoid hurry.",
+      "(Small accumulation) Commit steadily; correct small drift.",
+      "(Small accumulation) Face the test; refine your method.",
+      "(Small accumulation) Hold center; serve the bigger aim.",
+      "(Small accumulation) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(소축적) 작게 시작하고 의도를 분명히 하라.",
+      "(소축적) 자원을 정돈하고 서두르지 말라.",
+      "(소축적) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(소축적) 시험을 직면하고 방법을 다듬어라.",
+      "(소축적) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(소축적) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 10,
+    "key": "乾-兌",
+    "nameHan": "履",
+    "nameKo": "리",
+    "nameKo_long": "천택리",
+    "titleEn": "",
+    "theme_en": "Conduct; treading carefully",
+    "theme_ko": "행동 규범; 조심스러운 발걸음",
+    "judgment_en": "Move with decorum; courage with tact; danger avoided by propriety.",
+    "judgment_ko": "예의를 지켜 행동하라· 용기를 지혜롭게 써라· 바른 절도로 위험을 피하라.",
+    "image_en": "Heaven above, Lake below.",
+    "image_ko": "위 하늘, 아래 못.",
+    "keywords_en": [
+      "Conduct",
+      "treading carefully"
+    ],
+    "keywords_ko": [
+      "행동 규범",
+      "조심스러운 발걸음"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Conduct) Start modestly; set a clean intention.",
+      "(Conduct) Align resources; avoid hurry.",
+      "(Conduct) Commit steadily; correct small drift.",
+      "(Conduct) Face the test; refine your method.",
+      "(Conduct) Hold center; serve the bigger aim.",
+      "(Conduct) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(행동 규범) 작게 시작하고 의도를 분명히 하라.",
+      "(행동 규범) 자원을 정돈하고 서두르지 말라.",
+      "(행동 규범) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(행동 규범) 시험을 직면하고 방법을 다듬어라.",
+      "(행동 규범) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(행동 규범) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 11,
+    "key": "坤-乾",
+    "nameHan": "泰",
+    "nameKo": "태",
+    "nameKo_long": "지천태",
+    "titleEn": "",
+    "theme_en": "Peace; flourishing",
+    "theme_ko": "태평; 번영",
+    "judgment_en": "Heaven and earth connect; flow is smooth; build and distribute.",
+    "judgment_ko": "하늘과 땅이 통한다· 흐름이 원활하다· 세우고 나누라.",
+    "image_en": "Earth above, Heaven below.",
+    "image_ko": "위 땅, 아래 하늘.",
+    "keywords_en": [
+      "Peace",
+      "flourishing"
+    ],
+    "keywords_ko": [
+      "태평",
+      "번영"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Peace) Start modestly; set a clean intention.",
+      "(Peace) Align resources; avoid hurry.",
+      "(Peace) Commit steadily; correct small drift.",
+      "(Peace) Face the test; refine your method.",
+      "(Peace) Hold center; serve the bigger aim.",
+      "(Peace) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(태평) 작게 시작하고 의도를 분명히 하라.",
+      "(태평) 자원을 정돈하고 서두르지 말라.",
+      "(태평) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(태평) 시험을 직면하고 방법을 다듬어라.",
+      "(태평) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(태평) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 12,
+    "key": "乾-坤",
+    "nameHan": "否",
+    "nameKo": "부",
+    "nameKo_long": "천지부",
+    "titleEn": "",
+    "theme_en": "Standstill; blockage",
+    "theme_ko": "정체; 막힘",
+    "judgment_en": "Withdraw from corrupted channels; preserve integrity; wait it out.",
+    "judgment_ko": "타락한 길에서 물러나라· 진실성을 지켜라· 때를 기다리라.",
+    "image_en": "Heaven above, Earth below.",
+    "image_ko": "위 하늘, 아래 땅.",
+    "keywords_en": [
+      "Standstill",
+      "blockage"
+    ],
+    "keywords_ko": [
+      "정체",
+      "막힘"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Standstill) Start modestly; set a clean intention.",
+      "(Standstill) Align resources; avoid hurry.",
+      "(Standstill) Commit steadily; correct small drift.",
+      "(Standstill) Face the test; refine your method.",
+      "(Standstill) Hold center; serve the bigger aim.",
+      "(Standstill) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(정체) 작게 시작하고 의도를 분명히 하라.",
+      "(정체) 자원을 정돈하고 서두르지 말라.",
+      "(정체) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(정체) 시험을 직면하고 방법을 다듬어라.",
+      "(정체) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(정체) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 13,
+    "key": "乾-離",
+    "nameHan": "同人",
+    "nameKo": "동인",
+    "nameKo_long": "천화동인",
+    "titleEn": "",
+    "theme_en": "Fellowship in the open",
+    "theme_ko": "공개된 교우",
+    "judgment_en": "Unite beyond cliques; align on purpose; transparency builds trust.",
+    "judgment_ko": "파벌을 넘어 단결하라· 목표에 뜻을 모아라· 투명함이 신뢰를 만든다.",
+    "image_en": "Heaven above, Fire below.",
+    "image_ko": "위 하늘, 아래 불.",
+    "keywords_en": [
+      "Fellowship in the open"
+    ],
+    "keywords_ko": [
+      "공개된 교우"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Fellowship in the open) Start modestly; set a clean intention.",
+      "(Fellowship in the open) Align resources; avoid hurry.",
+      "(Fellowship in the open) Commit steadily; correct small drift.",
+      "(Fellowship in the open) Face the test; refine your method.",
+      "(Fellowship in the open) Hold center; serve the bigger aim.",
+      "(Fellowship in the open) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(공개된 교우) 작게 시작하고 의도를 분명히 하라.",
+      "(공개된 교우) 자원을 정돈하고 서두르지 말라.",
+      "(공개된 교우) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(공개된 교우) 시험을 직면하고 방법을 다듬어라.",
+      "(공개된 교우) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(공개된 교우) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 14,
+    "key": "離-乾",
+    "nameHan": "大有",
+    "nameKo": "대유",
+    "nameKo_long": "화천대유",
+    "titleEn": "",
+    "theme_en": "Great possession; abundance",
+    "theme_ko": "대유; 풍요",
+    "judgment_en": "Use strength to serve; generosity legitimizes power; share widely.",
+    "judgment_ko": "힘을 봉사에 쓰라· 관대함이 권위를 정당하게 한다· 넓게 나누라.",
+    "image_en": "Fire above, Heaven below.",
+    "image_ko": "위 불, 아래 하늘.",
+    "keywords_en": [
+      "Great possession",
+      "abundance"
+    ],
+    "keywords_ko": [
+      "대유",
+      "풍요"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Great possession) Start modestly; set a clean intention.",
+      "(Great possession) Align resources; avoid hurry.",
+      "(Great possession) Commit steadily; correct small drift.",
+      "(Great possession) Face the test; refine your method.",
+      "(Great possession) Hold center; serve the bigger aim.",
+      "(Great possession) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(대유) 작게 시작하고 의도를 분명히 하라.",
+      "(대유) 자원을 정돈하고 서두르지 말라.",
+      "(대유) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(대유) 시험을 직면하고 방법을 다듬어라.",
+      "(대유) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(대유) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 15,
+    "key": "坤-艮",
+    "nameHan": "謙",
+    "nameKo": "겸",
+    "nameKo_long": "지산겸",
+    "titleEn": "",
+    "theme_en": "Modesty; leveling",
+    "theme_ko": "겸손; 균형",
+    "judgment_en": "Reduce excess; center the humble; balance brings fortune.",
+    "judgment_ko": "과함을 줄여라· 겸손한 자를 중심에 두라· 균형이 복을 부른다.",
+    "image_en": "Earth above, Mountain below.",
+    "image_ko": "위 땅, 아래 산.",
+    "keywords_en": [
+      "Modesty",
+      "leveling"
+    ],
+    "keywords_ko": [
+      "겸손",
+      "균형"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Modesty) Start modestly; set a clean intention.",
+      "(Modesty) Align resources; avoid hurry.",
+      "(Modesty) Commit steadily; correct small drift.",
+      "(Modesty) Face the test; refine your method.",
+      "(Modesty) Hold center; serve the bigger aim.",
+      "(Modesty) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(겸손) 작게 시작하고 의도를 분명히 하라.",
+      "(겸손) 자원을 정돈하고 서두르지 말라.",
+      "(겸손) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(겸손) 시험을 직면하고 방법을 다듬어라.",
+      "(겸손) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(겸손) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 16,
+    "key": "震-坤",
+    "nameHan": "豫",
+    "nameKo": "예",
+    "nameKo_long": "뢰지예",
+    "titleEn": "",
+    "theme_en": "Enthusiasm; mobilization",
+    "theme_ko": "열의; 동원",
+    "judgment_en": "Inspire with music and vision; plan ahead; channel momentum.",
+    "judgment_ko": "음악과 비전으로 고무하라· 미리 계획하라· 기세를 잘 이끌라.",
+    "image_en": "Thunder above, Earth below.",
+    "image_ko": "위 우레, 아래 땅.",
+    "keywords_en": [
+      "Enthusiasm",
+      "mobilization"
+    ],
+    "keywords_ko": [
+      "열의",
+      "동원"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Enthusiasm) Start modestly; set a clean intention.",
+      "(Enthusiasm) Align resources; avoid hurry.",
+      "(Enthusiasm) Commit steadily; correct small drift.",
+      "(Enthusiasm) Face the test; refine your method.",
+      "(Enthusiasm) Hold center; serve the bigger aim.",
+      "(Enthusiasm) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(열의) 작게 시작하고 의도를 분명히 하라.",
+      "(열의) 자원을 정돈하고 서두르지 말라.",
+      "(열의) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(열의) 시험을 직면하고 방법을 다듬어라.",
+      "(열의) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(열의) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 17,
+    "key": "兌-震",
+    "nameHan": "隨",
+    "nameKo": "수",
+    "nameKo_long": "택뢰수",
+    "titleEn": "",
+    "theme_en": "Following; alignment",
+    "theme_ko": "수행; 정렬",
+    "judgment_en": "Follow what is timely; adapt to the worthy; don’t chase novelty.",
+    "judgment_ko": "때에 맞게 따르라· 가치 있는 것에 맞추라· 새로움만 좇지 말라.",
+    "image_en": "Lake above, Thunder below.",
+    "image_ko": "위 못, 아래 우레.",
+    "keywords_en": [
+      "Following",
+      "alignment"
+    ],
+    "keywords_ko": [
+      "수행",
+      "정렬"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Following) Start modestly; set a clean intention.",
+      "(Following) Align resources; avoid hurry.",
+      "(Following) Commit steadily; correct small drift.",
+      "(Following) Face the test; refine your method.",
+      "(Following) Hold center; serve the bigger aim.",
+      "(Following) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(수행) 작게 시작하고 의도를 분명히 하라.",
+      "(수행) 자원을 정돈하고 서두르지 말라.",
+      "(수행) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(수행) 시험을 직면하고 방법을 다듬어라.",
+      "(수행) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(수행) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 18,
+    "key": "艮-巽",
+    "nameHan": "蠱",
+    "nameKo": "고",
+    "nameKo_long": "산풍고",
+    "titleEn": "",
+    "theme_en": "Work on what has been spoiled",
+    "theme_ko": "폐단을 바로잡음",
+    "judgment_en": "Name the rot; repair roots; responsibility precedes renewal.",
+    "judgment_ko": "부패를 밝히라· 근본을 고치라· 책임이 새로움을 이끈다.",
+    "image_en": "Mountain above, Wind below.",
+    "image_ko": "위 산, 아래 바람.",
+    "keywords_en": [
+      "Work on what has been spoiled"
+    ],
+    "keywords_ko": [
+      "폐단을 바로잡음"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Work on what has been spoiled) Start modestly; set a clean intention.",
+      "(Work on what has been spoiled) Align resources; avoid hurry.",
+      "(Work on what has been spoiled) Commit steadily; correct small drift.",
+      "(Work on what has been spoiled) Face the test; refine your method.",
+      "(Work on what has been spoiled) Hold center; serve the bigger aim.",
+      "(Work on what has been spoiled) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(폐단을 바로잡음) 작게 시작하고 의도를 분명히 하라.",
+      "(폐단을 바로잡음) 자원을 정돈하고 서두르지 말라.",
+      "(폐단을 바로잡음) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(폐단을 바로잡음) 시험을 직면하고 방법을 다듬어라.",
+      "(폐단을 바로잡음) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(폐단을 바로잡음) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 19,
+    "key": "坤-兌",
+    "nameHan": "臨",
+    "nameKo": "임",
+    "nameKo_long": "지택임",
+    "titleEn": "",
+    "theme_en": "Approach; oversight",
+    "theme_ko": "임함; 감독",
+    "judgment_en": "Draw near with care; mentor others; set a seasonal plan.",
+    "judgment_ko": "신중히 다가가라· 다른 이를 이끌라· 시기에 맞는 계획을 세우라.",
+    "image_en": "Earth above, Lake below.",
+    "image_ko": "위 땅, 아래 못.",
+    "keywords_en": [
+      "Approach",
+      "oversight"
+    ],
+    "keywords_ko": [
+      "임함",
+      "감독"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Approach) Start modestly; set a clean intention.",
+      "(Approach) Align resources; avoid hurry.",
+      "(Approach) Commit steadily; correct small drift.",
+      "(Approach) Face the test; refine your method.",
+      "(Approach) Hold center; serve the bigger aim.",
+      "(Approach) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(임함) 작게 시작하고 의도를 분명히 하라.",
+      "(임함) 자원을 정돈하고 서두르지 말라.",
+      "(임함) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(임함) 시험을 직면하고 방법을 다듬어라.",
+      "(임함) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(임함) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 20,
+    "key": "巽-坤",
+    "nameHan": "觀",
+    "nameKo": "관",
+    "nameKo_long": "풍지관",
+    "titleEn": "",
+    "theme_en": "Contemplation; vantage",
+    "theme_ko": "관찰; 조망",
+    "judgment_en": "Climb the tower; see the pattern; reform yourself first.",
+    "judgment_ko": "높은 곳에 올라라· 패턴을 보라· 먼저 자신을 바로잡아라.",
+    "image_en": "Wind above, Earth below.",
+    "image_ko": "위 바람, 아래 땅.",
+    "keywords_en": [
+      "Contemplation",
+      "vantage"
+    ],
+    "keywords_ko": [
+      "관찰",
+      "조망"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Contemplation) Start modestly; set a clean intention.",
+      "(Contemplation) Align resources; avoid hurry.",
+      "(Contemplation) Commit steadily; correct small drift.",
+      "(Contemplation) Face the test; refine your method.",
+      "(Contemplation) Hold center; serve the bigger aim.",
+      "(Contemplation) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(관찰) 작게 시작하고 의도를 분명히 하라.",
+      "(관찰) 자원을 정돈하고 서두르지 말라.",
+      "(관찰) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(관찰) 시험을 직면하고 방법을 다듬어라.",
+      "(관찰) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(관찰) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 21,
+    "key": "離-震",
+    "nameHan": "噬嗑",
+    "nameKo": "서합",
+    "nameKo_long": "화뢰서합",
+    "titleEn": "",
+    "theme_en": "Biting through; decisiveness",
+    "theme_ko": "씹어 뚫음; 결단",
+    "judgment_en": "Remove obstructions; clarify law; apply measured penalties.",
+    "judgment_ko": "장애를 제거하라· 법도를 분명히 하라· 적절한 처벌을 시행하라.",
+    "image_en": "Fire above, Thunder below.",
+    "image_ko": "위 불, 아래 우레.",
+    "keywords_en": [
+      "Biting through",
+      "decisiveness"
+    ],
+    "keywords_ko": [
+      "씹어 뚫음",
+      "결단"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Biting through) Start modestly; set a clean intention.",
+      "(Biting through) Align resources; avoid hurry.",
+      "(Biting through) Commit steadily; correct small drift.",
+      "(Biting through) Face the test; refine your method.",
+      "(Biting through) Hold center; serve the bigger aim.",
+      "(Biting through) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(씹어 뚫음) 작게 시작하고 의도를 분명히 하라.",
+      "(씹어 뚫음) 자원을 정돈하고 서두르지 말라.",
+      "(씹어 뚫음) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(씹어 뚫음) 시험을 직면하고 방법을 다듬어라.",
+      "(씹어 뚫음) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(씹어 뚫음) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 22,
+    "key": "艮-離",
+    "nameHan": "賁",
+    "nameKo": "비",
+    "nameKo_long": "산화비",
+    "titleEn": "",
+    "theme_en": "Adornment; culture",
+    "theme_ko": "치장; 교화",
+    "judgment_en": "Beautify form to carry truth; style must fit substance.",
+    "judgment_ko": "진리를 담기 위해 형식을 아름답게 하라· 형식은 내용에 맞아야 한다.",
+    "image_en": "Mountain above, Fire below.",
+    "image_ko": "위 산, 아래 불.",
+    "keywords_en": [
+      "Adornment",
+      "culture"
+    ],
+    "keywords_ko": [
+      "치장",
+      "교화"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Adornment) Start modestly; set a clean intention.",
+      "(Adornment) Align resources; avoid hurry.",
+      "(Adornment) Commit steadily; correct small drift.",
+      "(Adornment) Face the test; refine your method.",
+      "(Adornment) Hold center; serve the bigger aim.",
+      "(Adornment) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(치장) 작게 시작하고 의도를 분명히 하라.",
+      "(치장) 자원을 정돈하고 서두르지 말라.",
+      "(치장) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(치장) 시험을 직면하고 방법을 다듬어라.",
+      "(치장) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(치장) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 23,
+    "key": "艮-坤",
+    "nameHan": "剝",
+    "nameKo": "박",
+    "nameKo_long": "산지박",
+    "titleEn": "",
+    "theme_en": "Splitting apart; stripping",
+    "theme_ko": "분해; 벗겨냄",
+    "judgment_en": "Let what must fall, fall; simplify to essentials; rebuild later.",
+    "judgment_ko": "떨어질 것은 떨어지게 두라· 본질로 단순화하라· 다음에 다시 세우라.",
+    "image_en": "Mountain above, Earth below.",
+    "image_ko": "위 산, 아래 땅.",
+    "keywords_en": [
+      "Splitting apart",
+      "stripping"
+    ],
+    "keywords_ko": [
+      "분해",
+      "벗겨냄"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Splitting apart) Start modestly; set a clean intention.",
+      "(Splitting apart) Align resources; avoid hurry.",
+      "(Splitting apart) Commit steadily; correct small drift.",
+      "(Splitting apart) Face the test; refine your method.",
+      "(Splitting apart) Hold center; serve the bigger aim.",
+      "(Splitting apart) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(분해) 작게 시작하고 의도를 분명히 하라.",
+      "(분해) 자원을 정돈하고 서두르지 말라.",
+      "(분해) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(분해) 시험을 직면하고 방법을 다듬어라.",
+      "(분해) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(분해) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 24,
+    "key": "坤-震",
+    "nameHan": "復",
+    "nameKo": "복",
+    "nameKo_long": "지뢰복",
+    "titleEn": "",
+    "theme_en": "Return; turning point",
+    "theme_ko": "복귀; 전환점",
+    "judgment_en": "A small cycle completes; resume the path; rest then restart.",
+    "judgment_ko": "작은 순환이 완성된다· 길을 다시 나서라· 쉬었다 다시 시작하라.",
+    "image_en": "Earth above, Thunder below.",
+    "image_ko": "위 땅, 아래 우레.",
+    "keywords_en": [
+      "Return",
+      "turning point"
+    ],
+    "keywords_ko": [
+      "복귀",
+      "전환점"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Return) Start modestly; set a clean intention.",
+      "(Return) Align resources; avoid hurry.",
+      "(Return) Commit steadily; correct small drift.",
+      "(Return) Face the test; refine your method.",
+      "(Return) Hold center; serve the bigger aim.",
+      "(Return) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(복귀) 작게 시작하고 의도를 분명히 하라.",
+      "(복귀) 자원을 정돈하고 서두르지 말라.",
+      "(복귀) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(복귀) 시험을 직면하고 방법을 다듬어라.",
+      "(복귀) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(복귀) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 25,
+    "key": "乾-震",
+    "nameHan": "无妄",
+    "nameKo": "무망",
+    "nameKo_long": "천뢰무망",
+    "titleEn": "",
+    "theme_en": "Innocence; the unexpected",
+    "theme_ko": "무망; the unexpected",
+    "judgment_en": "Act without ulterior motive; correct mistakes quickly.",
+    "judgment_ko": "사심 없이 행동하라· 잘못을 빠르게 바로잡아라.",
+    "image_en": "Heaven above, Thunder below.",
+    "image_ko": "위 하늘, 아래 우레.",
+    "keywords_en": [
+      "Innocence",
+      "the unexpected"
+    ],
+    "keywords_ko": [
+      "무망",
+      "the unexpected"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Innocence) Start modestly; set a clean intention.",
+      "(Innocence) Align resources; avoid hurry.",
+      "(Innocence) Commit steadily; correct small drift.",
+      "(Innocence) Face the test; refine your method.",
+      "(Innocence) Hold center; serve the bigger aim.",
+      "(Innocence) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(무망) 작게 시작하고 의도를 분명히 하라.",
+      "(무망) 자원을 정돈하고 서두르지 말라.",
+      "(무망) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(무망) 시험을 직면하고 방법을 다듬어라.",
+      "(무망) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(무망) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 26,
+    "key": "艮-乾",
+    "nameHan": "大畜",
+    "nameKo": "대축",
+    "nameKo_long": "산천대축",
+    "titleEn": "",
+    "theme_en": "Great taming; restraint",
+    "theme_ko": "대축; 절제",
+    "judgment_en": "Store strength; study tradition; release power deliberately.",
+    "judgment_ko": "힘을 비축하라· 전통을 배우라· 신중히 힘을 쓰라.",
+    "image_en": "Mountain above, Heaven below.",
+    "image_ko": "위 산, 아래 하늘.",
+    "keywords_en": [
+      "Great taming",
+      "restraint"
+    ],
+    "keywords_ko": [
+      "대축",
+      "절제"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Great taming) Start modestly; set a clean intention.",
+      "(Great taming) Align resources; avoid hurry.",
+      "(Great taming) Commit steadily; correct small drift.",
+      "(Great taming) Face the test; refine your method.",
+      "(Great taming) Hold center; serve the bigger aim.",
+      "(Great taming) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(대축) 작게 시작하고 의도를 분명히 하라.",
+      "(대축) 자원을 정돈하고 서두르지 말라.",
+      "(대축) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(대축) 시험을 직면하고 방법을 다듬어라.",
+      "(대축) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(대축) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 27,
+    "key": "艮-震",
+    "nameHan": "頤",
+    "nameKo": "이",
+    "nameKo_long": "산뢰이",
+    "titleEn": "",
+    "theme_en": "Nourishing; mouth",
+    "theme_ko": "양육; 입",
+    "judgment_en": "Mind what you take in and give out; words and food shape fate.",
+    "judgment_ko": "받고 내보내는 것을 주의하라· 말과 음식이 운명을 결정한다.",
+    "image_en": "Mountain above, Thunder below.",
+    "image_ko": "위 산, 아래 우레.",
+    "keywords_en": [
+      "Nourishing",
+      "mouth"
+    ],
+    "keywords_ko": [
+      "양육",
+      "입"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Nourishing) Start modestly; set a clean intention.",
+      "(Nourishing) Align resources; avoid hurry.",
+      "(Nourishing) Commit steadily; correct small drift.",
+      "(Nourishing) Face the test; refine your method.",
+      "(Nourishing) Hold center; serve the bigger aim.",
+      "(Nourishing) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(양육) 작게 시작하고 의도를 분명히 하라.",
+      "(양육) 자원을 정돈하고 서두르지 말라.",
+      "(양육) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(양육) 시험을 직면하고 방법을 다듬어라.",
+      "(양육) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(양육) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 28,
+    "key": "兌-巽",
+    "nameHan": "大過",
+    "nameKo": "대과",
+    "nameKo_long": "택풍대과",
+    "titleEn": "",
+    "theme_en": "Great excess; spanning",
+    "theme_ko": "대과; 지탱",
+    "judgment_en": "Bear a heavy load wisely; reinforce the weak beam; transition.",
+    "judgment_ko": "무거운 짐을 현명하게 감당하라· 약한 부분을 보강하라· 변화를 준비하라.",
+    "image_en": "Lake above, Wind below.",
+    "image_ko": "위 못, 아래 바람.",
+    "keywords_en": [
+      "Great excess",
+      "spanning"
+    ],
+    "keywords_ko": [
+      "대과",
+      "지탱"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Great excess) Start modestly; set a clean intention.",
+      "(Great excess) Align resources; avoid hurry.",
+      "(Great excess) Commit steadily; correct small drift.",
+      "(Great excess) Face the test; refine your method.",
+      "(Great excess) Hold center; serve the bigger aim.",
+      "(Great excess) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(대과) 작게 시작하고 의도를 분명히 하라.",
+      "(대과) 자원을 정돈하고 서두르지 말라.",
+      "(대과) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(대과) 시험을 직면하고 방법을 다듬어라.",
+      "(대과) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(대과) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 29,
+    "key": "坎-坎",
+    "nameHan": "坎",
+    "nameKo": "감",
+    "nameKo_long": "중수감",
+    "titleEn": "",
+    "theme_en": "The abyss; repeated risks",
+    "theme_ko": "험지; 거듭된 위험",
+    "judgment_en": "Keep to the path through danger; sincerity is your rope.",
+    "judgment_ko": "위험 속에서도 길을 지켜라· 진실함이 네 밧줄이다.",
+    "image_en": "Water above, Water below.",
+    "image_ko": "위 물, 아래 물.",
+    "keywords_en": [
+      "The abyss",
+      "repeated risks"
+    ],
+    "keywords_ko": [
+      "험지",
+      "거듭된 위험"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(The abyss) Start modestly; set a clean intention.",
+      "(The abyss) Align resources; avoid hurry.",
+      "(The abyss) Commit steadily; correct small drift.",
+      "(The abyss) Face the test; refine your method.",
+      "(The abyss) Hold center; serve the bigger aim.",
+      "(The abyss) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(험지) 작게 시작하고 의도를 분명히 하라.",
+      "(험지) 자원을 정돈하고 서두르지 말라.",
+      "(험지) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(험지) 시험을 직면하고 방법을 다듬어라.",
+      "(험지) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(험지) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 30,
+    "key": "離-離",
+    "nameHan": "離",
+    "nameKo": "리",
+    "nameKo_long": "중화리",
+    "titleEn": "",
+    "theme_en": "Clarity; adherence",
+    "theme_ko": "밝음; 의지",
+    "judgment_en": "Illuminate and be illuminated; join with what is luminous.",
+    "judgment_ko": "비추고 비추임을 받으라· 밝은 것과 함께하라.",
+    "image_en": "Fire above, Fire below.",
+    "image_ko": "위 불, 아래 불.",
+    "keywords_en": [
+      "Clarity",
+      "adherence"
+    ],
+    "keywords_ko": [
+      "밝음",
+      "의지"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Clarity) Start modestly; set a clean intention.",
+      "(Clarity) Align resources; avoid hurry.",
+      "(Clarity) Commit steadily; correct small drift.",
+      "(Clarity) Face the test; refine your method.",
+      "(Clarity) Hold center; serve the bigger aim.",
+      "(Clarity) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(밝음) 작게 시작하고 의도를 분명히 하라.",
+      "(밝음) 자원을 정돈하고 서두르지 말라.",
+      "(밝음) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(밝음) 시험을 직면하고 방법을 다듬어라.",
+      "(밝음) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(밝음) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 31,
+    "key": "兌-艮",
+    "nameHan": "咸",
+    "nameKo": "함",
+    "nameKo_long": "택산함",
+    "titleEn": "",
+    "theme_en": "Influence; attraction",
+    "theme_ko": "감응; 매력",
+    "judgment_en": "Move hearts gently; responsiveness creates accord.",
+    "judgment_ko": "마음을 부드럽게 움직여라· 민감하게 응답하라· 그리하여 화합을 이루라.",
+    "image_en": "Lake above, Mountain below.",
+    "image_ko": "위 못, 아래 산.",
+    "keywords_en": [
+      "Influence",
+      "attraction"
+    ],
+    "keywords_ko": [
+      "감응",
+      "매력"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Influence) Start modestly; set a clean intention.",
+      "(Influence) Align resources; avoid hurry.",
+      "(Influence) Commit steadily; correct small drift.",
+      "(Influence) Face the test; refine your method.",
+      "(Influence) Hold center; serve the bigger aim.",
+      "(Influence) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(감응) 작게 시작하고 의도를 분명히 하라.",
+      "(감응) 자원을 정돈하고 서두르지 말라.",
+      "(감응) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(감응) 시험을 직면하고 방법을 다듬어라.",
+      "(감응) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(감응) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 32,
+    "key": "震-巽",
+    "nameHan": "恒",
+    "nameKo": "항",
+    "nameKo_long": "뢰풍항",
+    "titleEn": "",
+    "theme_en": "Duration; constancy",
+    "theme_ko": "항구; 지속",
+    "judgment_en": "Commit to the long view; steady practice sustains bonds.",
+    "judgment_ko": "긴 안목에 헌신하라· 꾸준한 실천이 관계를 붙든다.",
+    "image_en": "Thunder above, Wind below.",
+    "image_ko": "위 우레, 아래 바람.",
+    "keywords_en": [
+      "Duration",
+      "constancy"
+    ],
+    "keywords_ko": [
+      "항구",
+      "지속"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Duration) Start modestly; set a clean intention.",
+      "(Duration) Align resources; avoid hurry.",
+      "(Duration) Commit steadily; correct small drift.",
+      "(Duration) Face the test; refine your method.",
+      "(Duration) Hold center; serve the bigger aim.",
+      "(Duration) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(항구) 작게 시작하고 의도를 분명히 하라.",
+      "(항구) 자원을 정돈하고 서두르지 말라.",
+      "(항구) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(항구) 시험을 직면하고 방법을 다듬어라.",
+      "(항구) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(항구) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 33,
+    "key": "乾-艮",
+    "nameHan": "遯",
+    "nameKo": "둔",
+    "nameKo_long": "천산둔",
+    "titleEn": "",
+    "theme_en": "Retreat; strategic withdrawal",
+    "theme_ko": "퇴각; 전략적 철수",
+    "judgment_en": "Yield ground to keep the initiative; preserve core strength.",
+    "judgment_ko": "주도권을 지키려면 물러설 줄 알아라· 핵심 힘을 보존하라.",
+    "image_en": "Heaven above, Mountain below.",
+    "image_ko": "위 하늘, 아래 산.",
+    "keywords_en": [
+      "Retreat",
+      "strategic withdrawal"
+    ],
+    "keywords_ko": [
+      "퇴각",
+      "전략적 철수"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Retreat) Start modestly; set a clean intention.",
+      "(Retreat) Align resources; avoid hurry.",
+      "(Retreat) Commit steadily; correct small drift.",
+      "(Retreat) Face the test; refine your method.",
+      "(Retreat) Hold center; serve the bigger aim.",
+      "(Retreat) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(퇴각) 작게 시작하고 의도를 분명히 하라.",
+      "(퇴각) 자원을 정돈하고 서두르지 말라.",
+      "(퇴각) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(퇴각) 시험을 직면하고 방법을 다듬어라.",
+      "(퇴각) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(퇴각) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 34,
+    "key": "震-乾",
+    "nameHan": "大壯",
+    "nameKo": "대장",
+    "nameKo_long": "뢰천대장",
+    "titleEn": "",
+    "theme_en": "Great power; vigor",
+    "theme_ko": "대장; 기세",
+    "judgment_en": "Use force ethically; align strength with justice before acting.",
+    "judgment_ko": "힘을 윤리적으로 쓰라· 행동 전에 힘을 정의와 맞추어라.",
+    "image_en": "Thunder above, Heaven below.",
+    "image_ko": "위 우레, 아래 하늘.",
+    "keywords_en": [
+      "Great power",
+      "vigor"
+    ],
+    "keywords_ko": [
+      "대장",
+      "기세"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Great power) Start modestly; set a clean intention.",
+      "(Great power) Align resources; avoid hurry.",
+      "(Great power) Commit steadily; correct small drift.",
+      "(Great power) Face the test; refine your method.",
+      "(Great power) Hold center; serve the bigger aim.",
+      "(Great power) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(대장) 작게 시작하고 의도를 분명히 하라.",
+      "(대장) 자원을 정돈하고 서두르지 말라.",
+      "(대장) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(대장) 시험을 직면하고 방법을 다듬어라.",
+      "(대장) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(대장) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 35,
+    "key": "離-坤",
+    "nameHan": "晉",
+    "nameKo": "진",
+    "nameKo_long": "화지진",
+    "titleEn": "",
+    "theme_en": "Progress; dawn",
+    "theme_ko": "진보; 여명",
+    "judgment_en": "Advance step by step; present your worth at court.",
+    "judgment_ko": "한 걸음씩 나아가라· 공적인 자리에서 가치를 드러내라.",
+    "image_en": "Fire above, Earth below.",
+    "image_ko": "위 불, 아래 땅.",
+    "keywords_en": [
+      "Progress",
+      "dawn"
+    ],
+    "keywords_ko": [
+      "진보",
+      "여명"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Progress) Start modestly; set a clean intention.",
+      "(Progress) Align resources; avoid hurry.",
+      "(Progress) Commit steadily; correct small drift.",
+      "(Progress) Face the test; refine your method.",
+      "(Progress) Hold center; serve the bigger aim.",
+      "(Progress) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(진보) 작게 시작하고 의도를 분명히 하라.",
+      "(진보) 자원을 정돈하고 서두르지 말라.",
+      "(진보) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(진보) 시험을 직면하고 방법을 다듬어라.",
+      "(진보) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(진보) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 36,
+    "key": "坤-離",
+    "nameHan": "明夷",
+    "nameKo": "명이",
+    "nameKo_long": "지화명이",
+    "titleEn": "",
+    "theme_en": "Darkening of the light",
+    "theme_ko": "명예가 가려짐",
+    "judgment_en": "Hide brilliance to survive; keep the flame within.",
+    "judgment_ko": "살아남기 위해 빛을 감추라· 내면의 불씨를 지켜라.",
+    "image_en": "Earth above, Fire below.",
+    "image_ko": "위 땅, 아래 불.",
+    "keywords_en": [
+      "Darkening of the light"
+    ],
+    "keywords_ko": [
+      "명예가 가려짐"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Darkening of the light) Start modestly; set a clean intention.",
+      "(Darkening of the light) Align resources; avoid hurry.",
+      "(Darkening of the light) Commit steadily; correct small drift.",
+      "(Darkening of the light) Face the test; refine your method.",
+      "(Darkening of the light) Hold center; serve the bigger aim.",
+      "(Darkening of the light) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(명예가 가려짐) 작게 시작하고 의도를 분명히 하라.",
+      "(명예가 가려짐) 자원을 정돈하고 서두르지 말라.",
+      "(명예가 가려짐) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(명예가 가려짐) 시험을 직면하고 방법을 다듬어라.",
+      "(명예가 가려짐) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(명예가 가려짐) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 37,
+    "key": "巽-離",
+    "nameHan": "家人",
+    "nameKo": "가인",
+    "nameKo_long": "풍화가인",
+    "titleEn": "",
+    "theme_en": "Family; domestic order",
+    "theme_ko": "가정; 가정 질서",
+    "judgment_en": "Roles well kept; warmth and rules; cultivate the hearth.",
+    "judgment_ko": "역할을 바르게 지켜라· 온기와 규범을 갖추라· 가정의 화덕을 가꾸라.",
+    "image_en": "Wind above, Fire below.",
+    "image_ko": "위 바람, 아래 불.",
+    "keywords_en": [
+      "Family",
+      "domestic order"
+    ],
+    "keywords_ko": [
+      "가정",
+      "가정 질서"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Family) Start modestly; set a clean intention.",
+      "(Family) Align resources; avoid hurry.",
+      "(Family) Commit steadily; correct small drift.",
+      "(Family) Face the test; refine your method.",
+      "(Family) Hold center; serve the bigger aim.",
+      "(Family) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(가정) 작게 시작하고 의도를 분명히 하라.",
+      "(가정) 자원을 정돈하고 서두르지 말라.",
+      "(가정) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(가정) 시험을 직면하고 방법을 다듬어라.",
+      "(가정) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(가정) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 38,
+    "key": "離-兌",
+    "nameHan": "睽",
+    "nameKo": "규",
+    "nameKo_long": "화택규",
+    "titleEn": "",
+    "theme_en": "Opposition; diversity",
+    "theme_ko": "대립; 차이",
+    "judgment_en": "Agree to disagree; find shared fire in difference.",
+    "judgment_ko": "다름을 인정하라· 차이 속에서 함께 타는 불씨를 찾으라.",
+    "image_en": "Fire above, Lake below.",
+    "image_ko": "위 불, 아래 못.",
+    "keywords_en": [
+      "Opposition",
+      "diversity"
+    ],
+    "keywords_ko": [
+      "대립",
+      "차이"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Opposition) Start modestly; set a clean intention.",
+      "(Opposition) Align resources; avoid hurry.",
+      "(Opposition) Commit steadily; correct small drift.",
+      "(Opposition) Face the test; refine your method.",
+      "(Opposition) Hold center; serve the bigger aim.",
+      "(Opposition) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(대립) 작게 시작하고 의도를 분명히 하라.",
+      "(대립) 자원을 정돈하고 서두르지 말라.",
+      "(대립) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(대립) 시험을 직면하고 방법을 다듬어라.",
+      "(대립) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(대립) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 39,
+    "key": "坎-艮",
+    "nameHan": "蹇",
+    "nameKo": "건",
+    "nameKo_long": "수산건",
+    "titleEn": "",
+    "theme_en": "Obstruction; lame step",
+    "theme_ko": "곤란; 삐걱거림",
+    "judgment_en": "Pause, seek allies, take a side path; then try again later.",
+    "judgment_ko": "잠시 멈추어 동맹을 구하고 우회하라· 이후 다시 도전하라.",
+    "image_en": "Water above, Mountain below.",
+    "image_ko": "위 물, 아래 산.",
+    "keywords_en": [
+      "Obstruction",
+      "lame step"
+    ],
+    "keywords_ko": [
+      "곤란",
+      "삐걱거림"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Obstruction) Start modestly; set a clean intention.",
+      "(Obstruction) Align resources; avoid hurry.",
+      "(Obstruction) Commit steadily; correct small drift.",
+      "(Obstruction) Face the test; refine your method.",
+      "(Obstruction) Hold center; serve the bigger aim.",
+      "(Obstruction) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(곤란) 작게 시작하고 의도를 분명히 하라.",
+      "(곤란) 자원을 정돈하고 서두르지 말라.",
+      "(곤란) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(곤란) 시험을 직면하고 방법을 다듬어라.",
+      "(곤란) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(곤란) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 40,
+    "key": "震-坎",
+    "nameHan": "解",
+    "nameKo": "해",
+    "nameKo_long": "뢰수해",
+    "titleEn": "",
+    "theme_en": "Release; forgiveness",
+    "theme_ko": "해제; 용서",
+    "judgment_en": "Untie knots; after the storm act simply; lighten burdens.",
+    "judgment_ko": "매듭을 풀어라· 폭풍 뒤엔 단순히 행동하라· 짐을 가볍게 하라.",
+    "image_en": "Thunder above, Water below.",
+    "image_ko": "위 우레, 아래 물.",
+    "keywords_en": [
+      "Release",
+      "forgiveness"
+    ],
+    "keywords_ko": [
+      "해제",
+      "용서"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Release) Start modestly; set a clean intention.",
+      "(Release) Align resources; avoid hurry.",
+      "(Release) Commit steadily; correct small drift.",
+      "(Release) Face the test; refine your method.",
+      "(Release) Hold center; serve the bigger aim.",
+      "(Release) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(해제) 작게 시작하고 의도를 분명히 하라.",
+      "(해제) 자원을 정돈하고 서두르지 말라.",
+      "(해제) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(해제) 시험을 직면하고 방법을 다듬어라.",
+      "(해제) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(해제) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 41,
+    "key": "艮-兌",
+    "nameHan": "損",
+    "nameKo": "손",
+    "nameKo_long": "산택손",
+    "titleEn": "",
+    "theme_en": "Decrease; offering",
+    "theme_ko": "손감; 봉헌",
+    "judgment_en": "Give up a little to gain harmony; reduce to increase.",
+    "judgment_ko": "조화를 위해 조금을 내어라· 덜어냄이 늘림이 된다.",
+    "image_en": "Mountain above, Lake below.",
+    "image_ko": "위 산, 아래 못.",
+    "keywords_en": [
+      "Decrease",
+      "offering"
+    ],
+    "keywords_ko": [
+      "손감",
+      "봉헌"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Decrease) Start modestly; set a clean intention.",
+      "(Decrease) Align resources; avoid hurry.",
+      "(Decrease) Commit steadily; correct small drift.",
+      "(Decrease) Face the test; refine your method.",
+      "(Decrease) Hold center; serve the bigger aim.",
+      "(Decrease) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(손감) 작게 시작하고 의도를 분명히 하라.",
+      "(손감) 자원을 정돈하고 서두르지 말라.",
+      "(손감) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(손감) 시험을 직면하고 방법을 다듬어라.",
+      "(손감) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(손감) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 42,
+    "key": "巽-震",
+    "nameHan": "益",
+    "nameKo": "익",
+    "nameKo_long": "풍뢰익",
+    "titleEn": "",
+    "theme_en": "Increase; benefit",
+    "theme_ko": "증익; 이익",
+    "judgment_en": "Redirect surplus to the worthy; generosity multiplies returns.",
+    "judgment_ko": "잉여를 합당한 데로 돌려라· 너그러움이 보답을 배가시킨다.",
+    "image_en": "Wind above, Thunder below.",
+    "image_ko": "위 바람, 아래 우레.",
+    "keywords_en": [
+      "Increase",
+      "benefit"
+    ],
+    "keywords_ko": [
+      "증익",
+      "이익"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Increase) Start modestly; set a clean intention.",
+      "(Increase) Align resources; avoid hurry.",
+      "(Increase) Commit steadily; correct small drift.",
+      "(Increase) Face the test; refine your method.",
+      "(Increase) Hold center; serve the bigger aim.",
+      "(Increase) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(증익) 작게 시작하고 의도를 분명히 하라.",
+      "(증익) 자원을 정돈하고 서두르지 말라.",
+      "(증익) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(증익) 시험을 직면하고 방법을 다듬어라.",
+      "(증익) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(증익) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 43,
+    "key": "兌-乾",
+    "nameHan": "夬",
+    "nameKo": "쾌",
+    "nameKo_long": "택천쾌",
+    "titleEn": "",
+    "theme_en": "Breakthrough; resolve",
+    "theme_ko": "결단; 단행",
+    "judgment_en": "Name the flaw; act openly; purge what is harmful.",
+    "judgment_ko": "허물을 명명하라· 공개적으로 행동하라· 해로운 것을 제거하라.",
+    "image_en": "Lake above, Heaven below.",
+    "image_ko": "위 못, 아래 하늘.",
+    "keywords_en": [
+      "Breakthrough",
+      "resolve"
+    ],
+    "keywords_ko": [
+      "결단",
+      "단행"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Breakthrough) Start modestly; set a clean intention.",
+      "(Breakthrough) Align resources; avoid hurry.",
+      "(Breakthrough) Commit steadily; correct small drift.",
+      "(Breakthrough) Face the test; refine your method.",
+      "(Breakthrough) Hold center; serve the bigger aim.",
+      "(Breakthrough) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(결단) 작게 시작하고 의도를 분명히 하라.",
+      "(결단) 자원을 정돈하고 서두르지 말라.",
+      "(결단) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(결단) 시험을 직면하고 방법을 다듬어라.",
+      "(결단) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(결단) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 44,
+    "key": "乾-巽",
+    "nameHan": "姤",
+    "nameKo": "구",
+    "nameKo_long": "천풍구",
+    "titleEn": "",
+    "theme_en": "Coming to meet; encounter",
+    "theme_ko": "구우의 만남; 조우",
+    "judgment_en": "A potent but unruly force arrives; set firm limits.",
+    "judgment_ko": "강하나 제어되지 않은 힘이 다가온다· 단단한 경계를 세워라.",
+    "image_en": "Heaven above, Wind below.",
+    "image_ko": "위 하늘, 아래 바람.",
+    "keywords_en": [
+      "Coming to meet",
+      "encounter"
+    ],
+    "keywords_ko": [
+      "구우의 만남",
+      "조우"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Coming to meet) Start modestly; set a clean intention.",
+      "(Coming to meet) Align resources; avoid hurry.",
+      "(Coming to meet) Commit steadily; correct small drift.",
+      "(Coming to meet) Face the test; refine your method.",
+      "(Coming to meet) Hold center; serve the bigger aim.",
+      "(Coming to meet) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(구우의 만남) 작게 시작하고 의도를 분명히 하라.",
+      "(구우의 만남) 자원을 정돈하고 서두르지 말라.",
+      "(구우의 만남) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(구우의 만남) 시험을 직면하고 방법을 다듬어라.",
+      "(구우의 만남) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(구우의 만남) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 45,
+    "key": "兌-坤",
+    "nameHan": "萃",
+    "nameKo": "취",
+    "nameKo_long": "택지취",
+    "titleEn": "",
+    "theme_en": "Gathering together; assembly",
+    "theme_ko": "취합; 집회",
+    "judgment_en": "Convene for a purpose; sincerity binds the crowd.",
+    "judgment_ko": "목적을 위해 모여라· 성실함이 무리를 결속시킨다.",
+    "image_en": "Lake above, Earth below.",
+    "image_ko": "위 못, 아래 땅.",
+    "keywords_en": [
+      "Gathering together",
+      "assembly"
+    ],
+    "keywords_ko": [
+      "취합",
+      "집회"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Gathering together) Start modestly; set a clean intention.",
+      "(Gathering together) Align resources; avoid hurry.",
+      "(Gathering together) Commit steadily; correct small drift.",
+      "(Gathering together) Face the test; refine your method.",
+      "(Gathering together) Hold center; serve the bigger aim.",
+      "(Gathering together) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(취합) 작게 시작하고 의도를 분명히 하라.",
+      "(취합) 자원을 정돈하고 서두르지 말라.",
+      "(취합) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(취합) 시험을 직면하고 방법을 다듬어라.",
+      "(취합) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(취합) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 46,
+    "key": "坤-巽",
+    "nameHan": "升",
+    "nameKo": "승",
+    "nameKo_long": "지풍승",
+    "titleEn": "",
+    "theme_en": "Pushing upward; ascent",
+    "theme_ko": "상승; 등반",
+    "judgment_en": "Rooted effort climbs; progress by humility and persistence.",
+    "judgment_ko": "뿌리 내린 노력이 오른다· 겸손과 끈기로 나아가라.",
+    "image_en": "Earth above, Wind below.",
+    "image_ko": "위 땅, 아래 바람.",
+    "keywords_en": [
+      "Pushing upward",
+      "ascent"
+    ],
+    "keywords_ko": [
+      "상승",
+      "등반"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Pushing upward) Start modestly; set a clean intention.",
+      "(Pushing upward) Align resources; avoid hurry.",
+      "(Pushing upward) Commit steadily; correct small drift.",
+      "(Pushing upward) Face the test; refine your method.",
+      "(Pushing upward) Hold center; serve the bigger aim.",
+      "(Pushing upward) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(상승) 작게 시작하고 의도를 분명히 하라.",
+      "(상승) 자원을 정돈하고 서두르지 말라.",
+      "(상승) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(상승) 시험을 직면하고 방법을 다듬어라.",
+      "(상승) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(상승) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 47,
+    "key": "兌-坎",
+    "nameHan": "困",
+    "nameKo": "곤",
+    "nameKo_long": "택수곤",
+    "titleEn": "",
+    "theme_en": "Oppression; exhaustion",
+    "theme_ko": "곤핍; 피로",
+    "judgment_en": "Constraints teach ingenuity; hold to inner joy.",
+    "judgment_ko": "제약이 기지를 가르친다· 내적 기쁨을 붙잡아라.",
+    "image_en": "Lake above, Water below.",
+    "image_ko": "위 못, 아래 물.",
+    "keywords_en": [
+      "Oppression",
+      "exhaustion"
+    ],
+    "keywords_ko": [
+      "곤핍",
+      "피로"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Oppression) Start modestly; set a clean intention.",
+      "(Oppression) Align resources; avoid hurry.",
+      "(Oppression) Commit steadily; correct small drift.",
+      "(Oppression) Face the test; refine your method.",
+      "(Oppression) Hold center; serve the bigger aim.",
+      "(Oppression) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(곤핍) 작게 시작하고 의도를 분명히 하라.",
+      "(곤핍) 자원을 정돈하고 서두르지 말라.",
+      "(곤핍) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(곤핍) 시험을 직면하고 방법을 다듬어라.",
+      "(곤핍) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(곤핍) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 48,
+    "key": "坎-巽",
+    "nameHan": "井",
+    "nameKo": "정",
+    "nameKo_long": "수풍정",
+    "titleEn": "",
+    "theme_en": "The well; source",
+    "theme_ko": "우물; 근원",
+    "judgment_en": "Maintain the commons; draw clear water; competence matters.",
+    "judgment_ko": "공공의 우물을 보존하라· 맑은 물을 길어 올려라· 실력이 중요하다.",
+    "image_en": "Water above, Wind below.",
+    "image_ko": "위 물, 아래 바람.",
+    "keywords_en": [
+      "The well",
+      "source"
+    ],
+    "keywords_ko": [
+      "우물",
+      "근원"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(The well) Start modestly; set a clean intention.",
+      "(The well) Align resources; avoid hurry.",
+      "(The well) Commit steadily; correct small drift.",
+      "(The well) Face the test; refine your method.",
+      "(The well) Hold center; serve the bigger aim.",
+      "(The well) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(우물) 작게 시작하고 의도를 분명히 하라.",
+      "(우물) 자원을 정돈하고 서두르지 말라.",
+      "(우물) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(우물) 시험을 직면하고 방법을 다듬어라.",
+      "(우물) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(우물) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 49,
+    "key": "兌-離",
+    "nameHan": "革",
+    "nameKo": "혁",
+    "nameKo_long": "택화혁",
+    "titleEn": "",
+    "theme_en": "Revolution; molting",
+    "theme_ko": "혁신; 탈피",
+    "judgment_en": "Change the mandate legitimately; renew by timing and virtue.",
+    "judgment_ko": "정당하게 명분을 바꾸라· 때와 덕으로 새로워져라.",
+    "image_en": "Lake above, Fire below.",
+    "image_ko": "위 못, 아래 불.",
+    "keywords_en": [
+      "Revolution",
+      "molting"
+    ],
+    "keywords_ko": [
+      "혁신",
+      "탈피"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Revolution) Start modestly; set a clean intention.",
+      "(Revolution) Align resources; avoid hurry.",
+      "(Revolution) Commit steadily; correct small drift.",
+      "(Revolution) Face the test; refine your method.",
+      "(Revolution) Hold center; serve the bigger aim.",
+      "(Revolution) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(혁신) 작게 시작하고 의도를 분명히 하라.",
+      "(혁신) 자원을 정돈하고 서두르지 말라.",
+      "(혁신) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(혁신) 시험을 직면하고 방법을 다듬어라.",
+      "(혁신) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(혁신) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 50,
+    "key": "離-巽",
+    "nameHan": "鼎",
+    "nameKo": "정",
+    "nameKo_long": "화풍정",
+    "titleEn": "",
+    "theme_en": "The cauldron; culture",
+    "theme_ko": "솥; 교화",
+    "judgment_en": "Refine raw into nourishment; establish a vessel for value.",
+    "judgment_ko": "날것을 양식으로 다듬어라· 가치를 담는 그릇을 세워라.",
+    "image_en": "Fire above, Wind below.",
+    "image_ko": "위 불, 아래 바람.",
+    "keywords_en": [
+      "The cauldron",
+      "culture"
+    ],
+    "keywords_ko": [
+      "솥",
+      "교화"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(The cauldron) Start modestly; set a clean intention.",
+      "(The cauldron) Align resources; avoid hurry.",
+      "(The cauldron) Commit steadily; correct small drift.",
+      "(The cauldron) Face the test; refine your method.",
+      "(The cauldron) Hold center; serve the bigger aim.",
+      "(The cauldron) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(솥) 작게 시작하고 의도를 분명히 하라.",
+      "(솥) 자원을 정돈하고 서두르지 말라.",
+      "(솥) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(솥) 시험을 직면하고 방법을 다듬어라.",
+      "(솥) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(솥) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 51,
+    "key": "震-震",
+    "nameHan": "震",
+    "nameKo": "진",
+    "nameKo_long": "중뢰진",
+    "titleEn": "",
+    "theme_en": "Arousing; thunder",
+    "theme_ko": "진동; thunder",
+    "judgment_en": "Shock awakens; respond correctly; awe restores order.",
+    "judgment_ko": "우레가 깨운다· 바르게 응답하라· 경외가 질서를 회복한다.",
+    "image_en": "Thunder above, Thunder below.",
+    "image_ko": "위 우레, 아래 우레.",
+    "keywords_en": [
+      "Arousing",
+      "thunder"
+    ],
+    "keywords_ko": [
+      "진동",
+      "thunder"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Arousing) Start modestly; set a clean intention.",
+      "(Arousing) Align resources; avoid hurry.",
+      "(Arousing) Commit steadily; correct small drift.",
+      "(Arousing) Face the test; refine your method.",
+      "(Arousing) Hold center; serve the bigger aim.",
+      "(Arousing) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(진동) 작게 시작하고 의도를 분명히 하라.",
+      "(진동) 자원을 정돈하고 서두르지 말라.",
+      "(진동) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(진동) 시험을 직면하고 방법을 다듬어라.",
+      "(진동) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(진동) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 52,
+    "key": "艮-艮",
+    "nameHan": "艮",
+    "nameKo": "간",
+    "nameKo_long": "중산간",
+    "titleEn": "",
+    "theme_en": "Keeping still; mountain",
+    "theme_ko": "정지; 산",
+    "judgment_en": "Still the back; settle the mind; stop at the right time.",
+    "judgment_ko": "등을 멈추듯 고요히 하라· 마음을 안정시켜라· 멈출 때 멈추어라.",
+    "image_en": "Mountain above, Mountain below.",
+    "image_ko": "위 산, 아래 산.",
+    "keywords_en": [
+      "Keeping still",
+      "mountain"
+    ],
+    "keywords_ko": [
+      "정지",
+      "산"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Keeping still) Start modestly; set a clean intention.",
+      "(Keeping still) Align resources; avoid hurry.",
+      "(Keeping still) Commit steadily; correct small drift.",
+      "(Keeping still) Face the test; refine your method.",
+      "(Keeping still) Hold center; serve the bigger aim.",
+      "(Keeping still) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(정지) 작게 시작하고 의도를 분명히 하라.",
+      "(정지) 자원을 정돈하고 서두르지 말라.",
+      "(정지) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(정지) 시험을 직면하고 방법을 다듬어라.",
+      "(정지) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(정지) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 53,
+    "key": "巽-艮",
+    "nameHan": "漸",
+    "nameKo": "점",
+    "nameKo_long": "풍산점",
+    "titleEn": "",
+    "theme_en": "Development; gradual",
+    "theme_ko": "점진; 점진",
+    "judgment_en": "Like geese landing; progress is steady and relational.",
+    "judgment_ko": "기러기가 내려앉듯· 성장은 느리되 관계로 이루어진다.",
+    "image_en": "Wind above, Mountain below.",
+    "image_ko": "위 바람, 아래 산.",
+    "keywords_en": [
+      "Development",
+      "gradual"
+    ],
+    "keywords_ko": [
+      "점진",
+      "점진"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Development) Start modestly; set a clean intention.",
+      "(Development) Align resources; avoid hurry.",
+      "(Development) Commit steadily; correct small drift.",
+      "(Development) Face the test; refine your method.",
+      "(Development) Hold center; serve the bigger aim.",
+      "(Development) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(점진) 작게 시작하고 의도를 분명히 하라.",
+      "(점진) 자원을 정돈하고 서두르지 말라.",
+      "(점진) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(점진) 시험을 직면하고 방법을 다듬어라.",
+      "(점진) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(점진) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 54,
+    "key": "震-兌",
+    "nameHan": "歸妹",
+    "nameKo": "귀매",
+    "nameKo_long": "뢰택귀매",
+    "titleEn": "",
+    "theme_en": "The marrying maiden",
+    "theme_ko": "귀매",
+    "judgment_en": "Fit your role within limits; don’t seize center prematurely.",
+    "judgment_ko": "한계를 지키며 역할에 맞추라· 서둘러 중심을 차지하려 들지 말라.",
+    "image_en": "Thunder above, Lake below.",
+    "image_ko": "위 우레, 아래 못.",
+    "keywords_en": [
+      "The marrying maiden"
+    ],
+    "keywords_ko": [
+      "귀매"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(The marrying maiden) Start modestly; set a clean intention.",
+      "(The marrying maiden) Align resources; avoid hurry.",
+      "(The marrying maiden) Commit steadily; correct small drift.",
+      "(The marrying maiden) Face the test; refine your method.",
+      "(The marrying maiden) Hold center; serve the bigger aim.",
+      "(The marrying maiden) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(귀매) 작게 시작하고 의도를 분명히 하라.",
+      "(귀매) 자원을 정돈하고 서두르지 말라.",
+      "(귀매) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(귀매) 시험을 직면하고 방법을 다듬어라.",
+      "(귀매) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(귀매) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 55,
+    "key": "震-離",
+    "nameHan": "豐",
+    "nameKo": "풍",
+    "nameKo_long": "뢰화풍",
+    "titleEn": "",
+    "theme_en": "Abundance; midday",
+    "theme_ko": "Abundance; midday",
+    "judgment_en": "Peak heat; manage plenty; complete and prepare decline.",
+    "judgment_ko": "절정의 열기· 풍요를 관리하라· 마무리하고 쇠퇴를 준비하라.",
+    "image_en": "Thunder above, Fire below.",
+    "image_ko": "위 우레, 아래 불.",
+    "keywords_en": [
+      "Abundance",
+      "midday"
+    ],
+    "keywords_ko": [
+      "Abundance",
+      "midday"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Abundance) Start modestly; set a clean intention.",
+      "(Abundance) Align resources; avoid hurry.",
+      "(Abundance) Commit steadily; correct small drift.",
+      "(Abundance) Face the test; refine your method.",
+      "(Abundance) Hold center; serve the bigger aim.",
+      "(Abundance) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(Abundance) 작게 시작하고 의도를 분명히 하라.",
+      "(Abundance) 자원을 정돈하고 서두르지 말라.",
+      "(Abundance) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(Abundance) 시험을 직면하고 방법을 다듬어라.",
+      "(Abundance) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(Abundance) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 56,
+    "key": "離-艮",
+    "nameHan": "旅",
+    "nameKo": "여",
+    "nameKo_long": "화산여",
+    "titleEn": "",
+    "theme_en": "The wanderer; travel",
+    "theme_ko": "여행자; 여행",
+    "judgment_en": "Be courteous abroad; light luggage; guard reputation.",
+    "judgment_ko": "타지에선 공손하라· 짐을 가볍게 하라· 명성을 지켜라.",
+    "image_en": "Fire above, Mountain below.",
+    "image_ko": "위 불, 아래 산.",
+    "keywords_en": [
+      "The wanderer",
+      "travel"
+    ],
+    "keywords_ko": [
+      "여행자",
+      "여행"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(The wanderer) Start modestly; set a clean intention.",
+      "(The wanderer) Align resources; avoid hurry.",
+      "(The wanderer) Commit steadily; correct small drift.",
+      "(The wanderer) Face the test; refine your method.",
+      "(The wanderer) Hold center; serve the bigger aim.",
+      "(The wanderer) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(여행자) 작게 시작하고 의도를 분명히 하라.",
+      "(여행자) 자원을 정돈하고 서두르지 말라.",
+      "(여행자) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(여행자) 시험을 직면하고 방법을 다듬어라.",
+      "(여행자) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(여행자) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 57,
+    "key": "巽-巽",
+    "nameHan": "巽",
+    "nameKo": "손",
+    "nameKo_long": "중풍손",
+    "titleEn": "",
+    "theme_en": "Gentle wind; penetration",
+    "theme_ko": "부드러운 바람; 침투",
+    "judgment_en": "Influence by permeation; small moves change the whole.",
+    "judgment_ko": "스며들어 영향하라· 작은 움직임이 전체를 바꾼다.",
+    "image_en": "Wind above, Wind below.",
+    "image_ko": "위 바람, 아래 바람.",
+    "keywords_en": [
+      "Gentle wind",
+      "penetration"
+    ],
+    "keywords_ko": [
+      "부드러운 바람",
+      "침투"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Gentle wind) Start modestly; set a clean intention.",
+      "(Gentle wind) Align resources; avoid hurry.",
+      "(Gentle wind) Commit steadily; correct small drift.",
+      "(Gentle wind) Face the test; refine your method.",
+      "(Gentle wind) Hold center; serve the bigger aim.",
+      "(Gentle wind) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(부드러운 바람) 작게 시작하고 의도를 분명히 하라.",
+      "(부드러운 바람) 자원을 정돈하고 서두르지 말라.",
+      "(부드러운 바람) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(부드러운 바람) 시험을 직면하고 방법을 다듬어라.",
+      "(부드러운 바람) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(부드러운 바람) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 58,
+    "key": "兌-兌",
+    "nameHan": "兌",
+    "nameKo": "태",
+    "nameKo_long": "중택태",
+    "titleEn": "",
+    "theme_en": "Joyous lake; exchange",
+    "theme_ko": "기쁨의 못; 교류",
+    "judgment_en": "Open speech and fair trade; happiness spreads by honesty.",
+    "judgment_ko": "열린 말과 공정한 교환· 정직이 기쁨을 퍼뜨린다.",
+    "image_en": "Lake above, Lake below.",
+    "image_ko": "위 못, 아래 못.",
+    "keywords_en": [
+      "Joyous lake",
+      "exchange"
+    ],
+    "keywords_ko": [
+      "기쁨의 못",
+      "교류"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Joyous lake) Start modestly; set a clean intention.",
+      "(Joyous lake) Align resources; avoid hurry.",
+      "(Joyous lake) Commit steadily; correct small drift.",
+      "(Joyous lake) Face the test; refine your method.",
+      "(Joyous lake) Hold center; serve the bigger aim.",
+      "(Joyous lake) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(기쁨의 못) 작게 시작하고 의도를 분명히 하라.",
+      "(기쁨의 못) 자원을 정돈하고 서두르지 말라.",
+      "(기쁨의 못) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(기쁨의 못) 시험을 직면하고 방법을 다듬어라.",
+      "(기쁨의 못) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(기쁨의 못) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 59,
+    "key": "巽-坎",
+    "nameHan": "渙",
+    "nameKo": "환",
+    "nameKo_long": "풍수환",
+    "titleEn": "",
+    "theme_en": "Dispersion; dissolving",
+    "theme_ko": "흩어짐; 용해",
+    "judgment_en": "Scatter barriers; gather again at the altar; sincerity unites.",
+    "judgment_ko": "장애를 흩트려라· 제단에서 다시 모여라· 성실함이 하나로 묶는다.",
+    "image_en": "Wind above, Water below.",
+    "image_ko": "위 바람, 아래 물.",
+    "keywords_en": [
+      "Dispersion",
+      "dissolving"
+    ],
+    "keywords_ko": [
+      "흩어짐",
+      "용해"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Dispersion) Start modestly; set a clean intention.",
+      "(Dispersion) Align resources; avoid hurry.",
+      "(Dispersion) Commit steadily; correct small drift.",
+      "(Dispersion) Face the test; refine your method.",
+      "(Dispersion) Hold center; serve the bigger aim.",
+      "(Dispersion) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(흩어짐) 작게 시작하고 의도를 분명히 하라.",
+      "(흩어짐) 자원을 정돈하고 서두르지 말라.",
+      "(흩어짐) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(흩어짐) 시험을 직면하고 방법을 다듬어라.",
+      "(흩어짐) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(흩어짐) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 60,
+    "key": "坎-兌",
+    "nameHan": "節",
+    "nameKo": "절",
+    "nameKo_long": "수택절",
+    "titleEn": "",
+    "theme_en": "Limitation; measure",
+    "theme_ko": "절제; 한계",
+    "judgment_en": "Set bounds; freedom grows within form; keep agreements.",
+    "judgment_ko": "한계를 정하라· 형식 안에서 자유가 자란다· 약속을 지켜라.",
+    "image_en": "Water above, Lake below.",
+    "image_ko": "위 물, 아래 못.",
+    "keywords_en": [
+      "Limitation",
+      "measure"
+    ],
+    "keywords_ko": [
+      "절제",
+      "한계"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Limitation) Start modestly; set a clean intention.",
+      "(Limitation) Align resources; avoid hurry.",
+      "(Limitation) Commit steadily; correct small drift.",
+      "(Limitation) Face the test; refine your method.",
+      "(Limitation) Hold center; serve the bigger aim.",
+      "(Limitation) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(절제) 작게 시작하고 의도를 분명히 하라.",
+      "(절제) 자원을 정돈하고 서두르지 말라.",
+      "(절제) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(절제) 시험을 직면하고 방법을 다듬어라.",
+      "(절제) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(절제) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 61,
+    "key": "巽-兌",
+    "nameHan": "中孚",
+    "nameKo": "중부",
+    "nameKo_long": "풍택중부",
+    "titleEn": "",
+    "theme_en": "Inner truth; trust",
+    "theme_ko": "중심의 진실; 신뢰",
+    "judgment_en": "A bird in the center; truth makes crossing possible.",
+    "judgment_ko": "한가운데의 새처럼· 진실이 건넘을 가능케 한다.",
+    "image_en": "Wind above, Lake below.",
+    "image_ko": "위 바람, 아래 못.",
+    "keywords_en": [
+      "Inner truth",
+      "trust"
+    ],
+    "keywords_ko": [
+      "중심의 진실",
+      "신뢰"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Inner truth) Start modestly; set a clean intention.",
+      "(Inner truth) Align resources; avoid hurry.",
+      "(Inner truth) Commit steadily; correct small drift.",
+      "(Inner truth) Face the test; refine your method.",
+      "(Inner truth) Hold center; serve the bigger aim.",
+      "(Inner truth) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(중심의 진실) 작게 시작하고 의도를 분명히 하라.",
+      "(중심의 진실) 자원을 정돈하고 서두르지 말라.",
+      "(중심의 진실) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(중심의 진실) 시험을 직면하고 방법을 다듬어라.",
+      "(중심의 진실) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(중심의 진실) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 62,
+    "key": "震-艮",
+    "nameHan": "小過",
+    "nameKo": "소과",
+    "nameKo_long": "뢰산소과",
+    "titleEn": "",
+    "theme_en": "Small exceeding; attention to detail",
+    "theme_ko": "소과; 세밀함",
+    "judgment_en": "Favor the small; avoid grand moves; humility protects.",
+    "judgment_ko": "작은 것을 돌보라· 큰일을 피하라· 겸손이 보호한다.",
+    "image_en": "Thunder above, Mountain below.",
+    "image_ko": "위 우레, 아래 산.",
+    "keywords_en": [
+      "Small exceeding",
+      "attention to detail"
+    ],
+    "keywords_ko": [
+      "소과",
+      "세밀함"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Small exceeding) Start modestly; set a clean intention.",
+      "(Small exceeding) Align resources; avoid hurry.",
+      "(Small exceeding) Commit steadily; correct small drift.",
+      "(Small exceeding) Face the test; refine your method.",
+      "(Small exceeding) Hold center; serve the bigger aim.",
+      "(Small exceeding) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(소과) 작게 시작하고 의도를 분명히 하라.",
+      "(소과) 자원을 정돈하고 서두르지 말라.",
+      "(소과) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(소과) 시험을 직면하고 방법을 다듬어라.",
+      "(소과) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(소과) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 63,
+    "key": "坎-離",
+    "nameHan": "既濟",
+    "nameKo": "기제",
+    "nameKo_long": "수화기제",
+    "titleEn": "",
+    "theme_en": "Already across; completion",
+    "theme_ko": "이미 건넘; 완결",
+    "judgment_en": "After crossing, maintain order; avoid arrogance at the end.",
+    "judgment_ko": "건넌 뒤에는 질서를 유지하라· 끝에서 자만을 경계하라.",
+    "image_en": "Water above, Fire below.",
+    "image_ko": "위 물, 아래 불.",
+    "keywords_en": [
+      "Already across",
+      "completion"
+    ],
+    "keywords_ko": [
+      "이미 건넘",
+      "완결"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Already across) Start modestly; set a clean intention.",
+      "(Already across) Align resources; avoid hurry.",
+      "(Already across) Commit steadily; correct small drift.",
+      "(Already across) Face the test; refine your method.",
+      "(Already across) Hold center; serve the bigger aim.",
+      "(Already across) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(이미 건넘) 작게 시작하고 의도를 분명히 하라.",
+      "(이미 건넘) 자원을 정돈하고 서두르지 말라.",
+      "(이미 건넘) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(이미 건넘) 시험을 직면하고 방법을 다듬어라.",
+      "(이미 건넘) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(이미 건넘) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  },
+  {
+    "no": 64,
+    "key": "離-坎",
+    "nameHan": "未濟",
+    "nameKo": "미제",
+    "nameKo_long": "화수미제",
+    "titleEn": "",
+    "theme_en": "Not yet across; preparation",
+    "theme_ko": "아직 건너지 않음; 준비",
+    "judgment_en": "Before crossing, arrange the team; small gains, great care.",
+    "judgment_ko": "건너기 전에 대열을 정비하라· 작은 이익에도 큰 주의를 기울여라.",
+    "image_en": "Fire above, Water below.",
+    "image_ko": "위 불, 아래 물.",
+    "keywords_en": [
+      "Not yet across",
+      "preparation"
+    ],
+    "keywords_ko": [
+      "아직 건너지 않음",
+      "준비"
+    ],
+    "pd_sources": [
+      {
+        "name": "James Legge, Sacred Books of the East vol.16 (1899)",
+        "url": "https://sacred-texts.com/ich/index.htm"
+      },
+      {
+        "name": "Wikisource: Book of Changes (public domain)",
+        "url": "https://en.wikisource.org/wiki/Book_of_Changes"
+      },
+      {
+        "name": "Chinese Text Project: Zhouyi (original Chinese)",
+        "url": "https://ctext.org/book-of-changes"
+      }
+    ],
+    "copyright_notice": "Original paraphrases derived from public-domain sources and the original Chinese text.",
+    "yao_en": [
+      "(Not yet across) Start modestly; set a clean intention.",
+      "(Not yet across) Align resources; avoid hurry.",
+      "(Not yet across) Commit steadily; correct small drift.",
+      "(Not yet across) Face the test; refine your method.",
+      "(Not yet across) Hold center; serve the bigger aim.",
+      "(Not yet across) Complete without pride; reset for the next cycle."
+    ],
+    "yao_ko": [
+      "(아직 건너지 않음) 작게 시작하고 의도를 분명히 하라.",
+      "(아직 건너지 않음) 자원을 정돈하고 서두르지 말라.",
+      "(아직 건너지 않음) 꾸준히 헌신하고 작은 일탈을 바로잡아라.",
+      "(아직 건너지 않음) 시험을 직면하고 방법을 다듬어라.",
+      "(아직 건너지 않음) 중심을 지켜 더 큰 목표에 봉사하라.",
+      "(아직 건너지 않음) 완성에 들떠 말고 다음 주기를 준비하라."
+    ]
+  }
+]
