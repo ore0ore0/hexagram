@@ -1,3 +1,14 @@
-Full 64-hexagram dataset was not found in this environment.
-A minimal sample (Hexagram 1) was included so the app runs.
-If you have your full JSON, replace src/data/hexagrams_i18n_public_with_yao.json.
+Both JSON data files contain all 64 hexagrams in King Wen order. Each has six
+contemporary English readings and six Korean readings, ordered bottom to top.
+The app loads hexagrams_i18n_public_with_yao_full64.json. The other filename is
+retained for earlier versions of the app.
+
+The modern readings draw on the classical Zhouyi and James Legge’s 1882 edition.
+https://zh.wikisource.org/wiki/周易
+https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16
+
+The daily table shares one sequence per local calendar date. Free casts use the
+browser’s random-number generator. Albums and reflections stay in this browser.
+Run npm ci and npm run dev to play locally. Use Node 22.12 or newer for npm test.
+The downloadable edition also includes play.html. Open it directly in a browser.
+To refresh the source ZIP and the standalone game, run npm run package:download.

@@ -1,427 +1,606 @@
-import React, { useEffect, useMemo, useState } from "react";
-import DB from "./data/hexagrams_i18n_public_with_yao_full64.json";
+import { useEffect, useRef, useState } from "react";
+import {
+  albumDays,
+  changedLine,
+  dailyCard,
+  dailyPrefix,
+  dailyTosses,
+  dayDate,
+  faces,
+  figureFor,
+  freeToss,
+  initialLanguage,
+  isChanging,
+  isYang,
+  lineValue,
+  localDay,
+  previousDay,
+  readingFor,
+  saveDaily,
+  type Lang,
+  type Line,
+  type Reaction,
+} from "./casting";
 
-type Coin = "H" | "T";
-type LineVal = 6 | 7 | 8 | 9;
-
-type Hexa = {
-  no: number;
-  key: string;
-  nameHan: string;
-  nameKo: string;
-  nameKo_long: string;
-  theme_en: string;
-  theme_ko: string;
-  judgment_en: string;
-  judgment_ko: string;
-  image_en: string;
-  image_ko: string;
-  yao_en: string[];
-  yao_ko: string[];
-  summary_en?: string;
-  summary_ko?: string;
+type Mode = "daily" | "free" | "album";
+const reactionNames = {
+  fit: { en: "It fit", ko: "잘 맞았어요" },
+  thinking: { en: "Still thinking", ko: "생각 중이에요" },
+  missed: { en: "Missed the mark", ko: "빗나갔어요" },
 };
+const formatDay = (day: string, lang: Lang) =>
+  new Intl.DateTimeFormat(lang === "ko" ? "ko-KR" : "en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+  }).format(dayDate(day));
 
-const DATA = DB as Hexa[];
-
-type TossRecord = { coins: Coin[]; sum: number; line: LineVal };
-
-const isYang = (v: LineVal) => v === 7 || v === 9;
-const isChanging = (v: LineVal) => v === 6 || v === 9;
-const toChanged = (v: LineVal): LineVal => (v === 6 ? 7 : v === 9 ? 8 : v);
-
-type TrigramInfo = { han: string; hangeul: string; symbol: string };
-const TRIGRAM_BY_BITS: Record<string, TrigramInfo> = {
-  "111": { han: "乾", hangeul: "건", symbol: "☰" },
-  "110": { han: "兌", hangeul: "태", symbol: "☱" },
-  "101": { han: "離", hangeul: "리", symbol: "☲" },
-  "100": { han: "震", hangeul: "진", symbol: "☳" },
-  "011": { han: "巽", hangeul: "손", symbol: "☴" },
-  "010": { han: "坎", hangeul: "감", symbol: "☵" },
-  "001": { han: "艮", hangeul: "간", symbol: "☶" },
-  "000": { han: "坤", hangeul: "곤", symbol: "☷" }
-};
-
-const TRIGRAM_MEANING = {
-  "乾": { ko: "하늘, 창조, 건(健)", en: "Heaven, creativity, vigor" },
-  "坤": { ko: "땅, 포용, 순(順)", en: "Earth, receptivity, yielding" },
-  "坎": { ko: "물, 험난, 감(陷)", en: "Water, danger, depth" },
-  "離": { ko: "불, 밝음, 붙음", en: "Fire, clarity, adherence" },
-  "震": { ko: "우레, 동함, 진동", en: "Thunder, arousal, shock" },
-  "巽": { ko: "바람, 스밈, 순응", en: "Wind, penetration, compliance" },
-  "艮": { ko: "산, 멈춤, 그침", en: "Mountain, stillness, stopping" },
-  "兌": { ko: "못, 기쁨, 교감", en: "Lake, joy, exchange" }
-} as const;
-
-function normalizeKey(s: string) {
-  return (s || "")
-    .replace(/[\s–—\-]/g, "") // remove spaces/dashes
-    .replace(/為/g, "-")       // tolerate "乾為天" style
-    .trim();
-}
-function makePair(a: string, b: string) {
-  return normalizeKey(`${a}-${b}`);
-}
-
-function triKeyFrom3(vals: LineVal[]): string {
-  const b0 = isYang(vals[0]) ? 1 : 0;
-  const b1 = isYang(vals[1]) ? 1 : 0;
-  const b2 = isYang(vals[2]) ? 1 : 0;
-  return `${b0}${b1}${b2}`;
-}
-
-function getPairFromLines(lines: LineVal[]): { upper: string; lower: string } | null {
-  if (!lines || lines.length < 6) return null;
-  const lower3 = lines.slice(0, 3);
-  const upper3 = lines.slice(3, 6);
-  const lowerTri = TRIGRAM_BY_BITS[triKeyFrom3(lower3)];
-  const upperTri = TRIGRAM_BY_BITS[triKeyFrom3(upper3)];
-  if (!lowerTri || !upperTri) return null;
-  return { upper: upperTri.han, lower: lowerTri.han };
-}
-
-function lookup(lines: LineVal[]) {
-  const pair = getPairFromLines(lines);
-  if (!pair) return null;
-
-  const want = makePair(pair.upper, pair.lower);
-  const wantRev = makePair(pair.lower, pair.upper);
-
-  // exact/normalized key
-  let found = DATA.find(d => normalizeKey(d.key) === want);
-  if (found) return found;
-
-  // reverse order fallback
-  found = DATA.find(d => normalizeKey(d.key) === wantRev);
-  if (found) return found;
-
-  // keys like "乾坤" (no separator)
-  found = DATA.find(d => {
-    const k = normalizeKey(d.key);
-    return k === pair.upper + pair.lower || k === pair.lower + pair.upper;
-  });
-  return found ?? null;
-}
-
-function Badge({ children }: { children: React.ReactNode }) {
+function Lines({ values, lang }: { values: Line[]; lang: Lang }) {
+  const ko = lang === "ko";
   return (
-    <span className="inline-block px-2 py-0.5 rounded-md bg-slate-800 border border-slate-700 text-xs">
-      {children}
-    </span>
+    <ol
+      className="hex-lines"
+      reversed
+      aria-label={ko ? "위에서 아래로 본 효" : "Lines shown from top to bottom"}
+    >
+      {[5, 4, 3, 2, 1, 0].map((i) => {
+        const v = values[i];
+        return (
+          <li
+            key={i}
+            data-empty={!v}
+            data-split={v && !isYang(v)}
+            data-moving={v && isChanging(v)}
+          >
+            <span className="line-index">{i + 1}</span>
+            <span className="line-bars" aria-hidden="true">
+              <i />
+              <i />
+            </span>
+            <span className="line-number">
+              {v ? String(v) + (isChanging(v) ? " ✧" : "") : "·"}
+            </span>
+            <span className="sr-only">
+              {v
+                ? (isYang(v) ? (ko ? "양효" : "yang") : ko ? "음효" : "yin") +
+                  (isChanging(v) ? (ko ? " 변효" : " changing") : "")
+                : ko
+                  ? "아직 던지지 않음"
+                  : "uncast"}
+            </span>
+          </li>
+        );
+      })}
+    </ol>
   );
 }
-
-function CoinFace({ face, animate }: { face: Coin; animate?: boolean }) {
+function Coins({
+  mask,
+  roll,
+  lang,
+}: {
+  mask: number | undefined;
+  roll: number;
+  lang: Lang;
+}) {
+  const ko = lang === "ko",
+    toss = mask === undefined ? null : faces(mask);
+  const name = (head: boolean) =>
+    head ? (ko ? "앞면" : "Heads") : ko ? "뒷면" : "Tails";
   return (
-    <div className={`w-6 h-6 rounded-full grid place-items-center border border-slate-700 bg-slate-900 ${animate ? "coin-spin" : ""}`}>
-      <span className="text-xs font-semibold">{face}</span>
+    <div
+      className="coins"
+      role="img"
+      aria-label={
+        toss
+          ? toss.map(name).join(" · ")
+          : ko
+            ? "점괘를 위한 동전 세 닢"
+            : "Three casting coins"
+      }
+    >
+      {[0, 1, 2].map((i) => (
+        <div
+          className={
+            "coin" +
+            (toss && !toss[i] ? " tails" : "") +
+            (roll ? " just-tossed" : "")
+          }
+          key={i + "-" + roll}
+          aria-hidden="true"
+        >
+          <span>{toss ? (toss[i] ? "三" : "二") : "易"}</span>
+          <i />
+          <small>{toss ? name(toss[i]) : ko ? "주역" : "YI JING"}</small>
+        </div>
+      ))}
     </div>
   );
 }
+function FigureDetails({
+  lines,
+  lang,
+  changed = false,
+}: {
+  lines: Line[];
+  lang: Lang;
+  changed?: boolean;
+}) {
+  const ko = lang === "ko",
+    { figure, upper, lower } = figureFor(lines);
+  return (
+    <details className="reading-detail">
+      <summary>
+        {changed
+          ? ko
+            ? "변화괘"
+            : "Resulting figure"
+          : ko
+            ? "본괘와 여섯 효"
+            : "Primary figure and all six lines"}
+        <span>
+          {figure.nameHan} · {figure.no}
+        </span>
+      </summary>
+      <div className="detail-body">
+        <h3>{ko ? figure.nameKo_long : figure.titleEn}</h3>
+        <Lines values={lines} lang={lang} />
+        <p>
+          {ko ? figure.image_ko : figure.image_en}{" "}
+          {ko ? figure.judgment_ko : figure.judgment_en}
+        </p>
+        <dl className="trigrams">
+          <div>
+            <dt>{ko ? "상괘" : "Upper trigram"}</dt>
+            <dd>
+              {upper.han} · {upper[lang]}
+            </dd>
+          </div>
+          <div>
+            <dt>{ko ? "하괘" : "Lower trigram"}</dt>
+            <dd>
+              {lower.han} · {lower[lang]}
+            </dd>
+          </div>
+        </dl>
+        <ol className="line-readings">
+          {(ko ? figure.yao_ko : figure.yao_en).map((text, i) => (
+            <li key={i} data-moving={isChanging(lines[i])}>
+              <b>
+                {ko ? i + 1 + "효" : "Line " + (i + 1)}
+                {isChanging(lines[i]) && (ko ? " · 변효" : " · Changing")}
+              </b>
+              {text}
+            </li>
+          ))}
+        </ol>
+      </div>
+    </details>
+  );
+}
+function Reading({
+  masks,
+  lang,
+  headingRef,
+}: {
+  masks: number[];
+  lang: Lang;
+  headingRef: React.Ref<HTMLHeadingElement>;
+}) {
+  const ko = lang === "ko",
+    { main, lines, focus, moving } = readingFor(masks),
+    figure = main.figure;
+  return (
+    <article className="reading" aria-label={ko ? "점괘 풀이" : "Your reading"}>
+      <div className="oracle-face">
+        <div className="figure-id">
+          <span>{figure.nameHan}</span>
+          <small>{ko ? "제" + figure.no + "괘" : "Figure " + figure.no}</small>
+        </div>
+        <div>
+          <h2 tabIndex={-1} ref={headingRef}>
+            {ko ? figure.nameKo_long : figure.titleEn}
+          </h2>
+          <p className="saying">
+            {(ko ? figure.yao_ko : figure.yao_en)[focus]}
+          </p>
+          <small>
+            {moving.length
+              ? ko
+                ? "변효에서 고른 한마디"
+                : "From a changing line"
+              : ko
+                ? "오늘 되새길 한 효"
+                : "A line to consider"}{" "}
+            · {ko ? focus + 1 + "효" : "Line " + (focus + 1)}
+          </small>
+        </div>
+      </div>
+      <FigureDetails lines={lines} lang={lang} />
+      {moving.length ? (
+        <FigureDetails lines={lines.map(changedLine)} lang={lang} changed />
+      ) : (
+        <p className="steady">
+          {ko
+            ? "변효가 없어 본괘가 그대로 이어져요."
+            : "No lines change in this cast. The primary figure holds."}
+        </p>
+      )}
+      <details className="reading-detail">
+        <summary>
+          {ko ? "동전 기록" : "Toss history"}
+          <span>{ko ? "아래에서 위로" : "Bottom to top"}</span>
+        </summary>
+        <ol className="toss-log">
+          {masks.map((m, i) => (
+            <li key={i}>
+              <span>{ko ? i + 1 + "효" : "Line " + (i + 1)}</span>
+              <span>
+                {faces(m)
+                  .map((h) => (h ? (ko ? "앞" : "H") : ko ? "뒤" : "T"))
+                  .join(" · ")}
+              </span>
+              <b>{lineValue(m)}</b>
+            </li>
+          ))}
+        </ol>
+      </details>
+    </article>
+  );
+}
 
-function LineGlyph({ v, highlight }: { v: LineVal | null; highlight?: boolean }) {
-  if (v === null) {
+export default function App() {
+  const [lang, setLang] = useState<Lang>(initialLanguage),
+    [mode, setMode] = useState<Mode>("daily");
+  const [day, setDay] = useState(() => localDay()),
+    [selected, setSelected] = useState<string | null>(null);
+  const [free, setFree] = useState<number[]>([]),
+    [roll, setRoll] = useState(0),
+    [, refresh] = useState(0),
+    [durable, setDurable] = useState(true);
+  const resultFocus = useRef(false),
+    heading = useRef<HTMLHeadingElement>(null);
+  const ko = lang === "ko",
+    days = albumDays(),
+    current = dailyCard(day),
+    albumDay = selected && days.includes(selected) ? selected : days[0];
+  const shownDay = mode === "album" ? albumDay : day;
+  const masks =
+    mode === "free"
+      ? free
+      : mode === "album"
+        ? albumDay
+          ? dailyTosses(albumDay)
+          : []
+        : dailyTosses(day).slice(0, current.count);
+  const complete = masks.length === 6,
+    yesterday = previousDay(day),
+    past = dailyCard(yesterday);
+  const distinct = new Set(
+    days.map((d) => readingFor(dailyTosses(d)).main.figure.no),
+  ).size;
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.title = ko
+      ? "헥사그램 · 오늘의 점괘"
+      : "Hexagram · The Daily Reading";
+    try {
+      localStorage.setItem("hexa-lang", lang);
+    } catch {
+      /* Language still works in this tab. */
+    }
+  }, [lang]);
+  useEffect(() => {
+    let timer: number;
+    function clock() {
+      const now = new Date();
+      setDay(localDay(now));
+      const midnight = new Date(now);
+      midnight.setHours(24, 0, 0, 0);
+      clearTimeout(timer);
+      timer = window.setTimeout(clock, midnight.getTime() - now.getTime());
+    }
+    function sync(e: StorageEvent) {
+      if (!e.key || e.key.startsWith(dailyPrefix)) refresh((n) => n + 1);
+      if (e.key === "hexa-lang" && (e.newValue === "ko" || e.newValue === "en"))
+        setLang(e.newValue);
+      clock();
+    }
+    clock();
+    window.addEventListener("storage", sync);
+    window.addEventListener("focus", clock);
+    document.addEventListener("visibilitychange", clock);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("storage", sync);
+      window.removeEventListener("focus", clock);
+      document.removeEventListener("visibilitychange", clock);
+    };
+  }, []);
+  useEffect(() => {
+    if (resultFocus.current && complete) {
+      heading.current?.focus();
+      resultFocus.current = false;
+    }
+  }, [complete, mode]);
+  function write(date: string, count: number, reaction?: Reaction) {
+    setDurable(saveDaily(date, count, reaction));
+    refresh((n) => n + 1);
+  }
+  function cast(all: boolean) {
+    let count = masks.length;
+    if (mode === "daily") {
+      const now = localDay();
+      setDay(now);
+      count = dailyCard(now).count;
+      if (count === 6) return;
+      write(now, all ? 6 : count + 1);
+    } else if (mode === "free") {
+      if (count === 6) return;
+      const more = Array.from({ length: all ? 6 - count : 1 }, freeToss);
+      setFree((prev) => [...prev, ...more].slice(0, 6));
+    } else return;
+    resultFocus.current = all || count === 5;
+    setRoll((x) => x + 1);
+  }
+  function switchMode(next: Mode) {
+    setMode(next);
+    setRoll(0);
+    resultFocus.current = false;
+  }
+  function newFree() {
+    setFree([]);
+    setRoll(0);
+    setMode("free");
+  }
+  function openDay(date: string) {
+    setSelected(date);
+    switchMode("album");
+  }
+  function reflection(date: string) {
+    const card = dailyCard(date);
     return (
-      <div className="flex items-center gap-2 opacity-30">
-        <div className="font-mono">* * * *</div>
-        <div className="text-xs">&nbsp;</div>
+      <div className="reflection">
+        <strong>
+          {ko
+            ? "하루를 돌아보니 어땠나요?"
+            : "Looking back, did it fit your day?"}
+        </strong>
+        <div
+          className="reaction-buttons"
+          role="group"
+          aria-label={ko ? "내 감상" : "Your reflection"}
+        >
+          {(Object.keys(reactionNames) as Reaction[]).map((key) => (
+            <button
+              key={key}
+              aria-pressed={card.reaction === key}
+              onClick={() => write(date, 6, key)}
+            >
+              {reactionNames[key][lang]}
+            </button>
+          ))}
+        </div>
       </div>
     );
   }
-  const isY = v === 7 || v === 9;
-  const isC = v === 6 || v === 9;
+  const title =
+    mode === "daily"
+      ? ko
+        ? "오늘의 점괘"
+        : "The daily reading"
+      : mode === "free"
+        ? ko
+          ? "자유 점괘"
+          : "The free cast"
+        : ko
+          ? "나의 점괘첩"
+          : "Your reading album";
   return (
-    <div className={`flex items-center gap-2 ${highlight ? "text-emerald-400" : ""}`}>
-      <div className="font-mono text-lg">
-        {isY ? "━━━" : "━ ━"}
-        {isC ? (isY ? " ✕" : " ○") : ""}
-      </div>
-      <div className="opacity-70 text-xs">{v}</div>
-    </div>
-  );
-}
-
-function SectionCard({ title, right, children }:{ title: string; right?: React.ReactNode; children: React.ReactNode }) {
-  return (
-    <div className="rounded-2xl border border-slate-800 bg-slate-900/40 p-4">
-      <div className="flex items-center justify-between mb-3">
-        <h2 className="font-semibold">{title}</h2>
-        {right}
-      </div>
-      {children}
-    </div>
-  );
-}
-
-const TrigramMeaningBox = ({ upperHan, lowerHan, lang }:{ upperHan:string; lowerHan:string; lang:"ko"|"en" }) => {
-  const upper = TRIGRAM_MEANING[upperHan as keyof typeof TRIGRAM_MEANING];
-  const lower = TRIGRAM_MEANING[lowerHan as keyof typeof TRIGRAM_MEANING];
-  if (!upper || !lower) return null;
-  return (
-    <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-3">
-      <div className="text-xs opacity-80 mb-2">{lang==="ko" ? "팔괘 의미" : "Trigram meanings"}</div>
-      <div className="grid grid-cols-2 gap-2 text-xs">
-        <div className="rounded-lg border border-slate-800 bg-slate-950/50 p-2">
-          <div className="font-semibold mb-1">{upperHan} {lang==="ko" ? "(상괘)" : "(Upper)"} </div>
-          <div className="opacity-90">{lang==="ko" ? upper.ko : upper.en}</div>
+    <main className="oracle-shell">
+      <header className="mast">
+        <div className="brand">
+          <i className="brand-seal" aria-hidden="true">
+            易
+          </i>
+          <span>{ko ? "헥사그램" : "Hexagram"}</span>
         </div>
-        <div className="rounded-lg border border-slate-800 bg-slate-950/50 p-2">
-          <div className="font-semibold mb-1">{lowerHan} {lang==="ko" ? "(하괘)" : "(Lower)"} </div>
-          <div className="opacity-90">{lang==="ko" ? lower.ko : lower.en}</div>
+        <div className="languages" aria-label={ko ? "언어" : "Language"}>
+          <button lang="ko" aria-pressed={ko} onClick={() => setLang("ko")}>
+            한국어
+          </button>
+          <button lang="en" aria-pressed={!ko} onClick={() => setLang("en")}>
+            English
+          </button>
         </div>
+      </header>
+      <nav
+        className="table-nav"
+        aria-label={ko ? "점괘 메뉴" : "Reading tables"}
+      >
+        {(["daily", "free", "album"] as Mode[]).map((m, i) => (
+          <button
+            key={m}
+            aria-pressed={m === mode}
+            onClick={() => switchMode(m)}
+          >
+            {
+              (ko
+                ? ["오늘의 점괘", "자유 점괘", "점괘첩"]
+                : ["Daily table", "Free cast", "My album"])[i]
+            }
+          </button>
+        ))}
+      </nav>
+      <div className="page-heading">
+        <div>
+          <p className="eyebrow">
+            {mode === "free"
+              ? ko
+                ? "동전 세 닢 · 여섯 효"
+                : "Three coins · six lines"
+              : mode === "album"
+                ? ko
+                  ? "이 기기에 모은 기록"
+                  : "Collected on this device"
+                : formatDay(day, lang)}
+          </p>
+          <h1>{title}</h1>
+        </div>
+        {mode !== "free" && (
+          <span className="collection-count">
+            {ko ? "수집한 괘" : "Figures collected"} <b>{distinct} / 64</b>
+          </span>
+        )}
       </div>
-    </div>
-  );
-};
-
-export default function App() {
-  const [lines, setLines] = useState<LineVal[]>([]);
-  const [tossHistory, setTossHistory] = useState<TossRecord[]>([]);
-  const [isFlipping, setIsFlipping] = useState(false);
-  const [lang, setLang] = useState<"ko" | "en">("ko");
-
-  useEffect(() => {
-    const saved = localStorage.getItem("hexa-lang") as "ko" | "en" | null;
-    if (saved) setLang(saved);
-  }, []);
-  useEffect(() => {
-    localStorage.setItem("hexa-lang", lang);
-  }, [lang]);
-
-  const canToss = lines.length < 6;
-
-  const changedLines = useMemo<LineVal[] | null>(() => {
-    if (lines.length !== 6) return null;
-    return lines.map(toChanged) as LineVal[];
-  }, [lines]);
-
-  const pairMain = useMemo(() => getPairFromLines(lines), [lines]);
-  const hexMain = useMemo(() => lookup(lines), [lines]);
-  const hexChanged = useMemo(() => (changedLines ? lookup(changedLines) : null), [changedLines]);
-  const pairChanged = useMemo(() => (changedLines ? getPairFromLines(changedLines) : null), [changedLines]);
-
-  const changingIdx = useMemo(() => {
-    if (lines.length !== 6) return [];
-    return lines.map((v, i) => (isChanging(v) ? i : -1)).filter((i) => i >= 0);
-  }, [lines]);
-
-  async function tossOnce() {
-    if (!canToss) return;
-    setIsFlipping(true);
-    await new Promise(res => setTimeout(res, 380));
-    const coins: Coin[] = [0, 1, 2].map(() => (Math.random() < 0.5 ? "H" : "T"));
-    const sum = coins.reduce((a, c) => a + (c === "H" ? 3 : 2), 0);
-    const line = (sum === 6 ? 6 : sum === 7 ? 7 : sum === 8 ? 8 : 9) as LineVal;
-    setLines((prev) => [...prev, line]);
-    setTossHistory((prev) => [...prev, { coins, sum, line }]);
-    setIsFlipping(false);
-  }
-
-  function reset() {
-    setLines([]);
-    setTossHistory([]);
-  }
-
-  const progress = Math.floor((lines.length / 6) * 100);
-
-  return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-950 to-black text-slate-100 p-4 md:p-8">
-      <style>{`
-        @keyframes spin { 0% { transform: rotateY(0deg); } 100% { transform: rotateY(720deg);} }
-        .coin-spin { animation: spin 0.38s ease-in-out; }
-      `}</style>
-
-      <div className="max-w-7xl mx-auto space-y-8">
-        <header className="flex items-center justify-between gap-3">
-          <div>
-            <h1 className="text-xl md:text-2xl font-bold">척전법 주역 점괘 생성기</h1>
-            <p className="text-xs opacity-70">{lang==="ko" ? "동전 6번 던져 본괘/변화괘, 팔괘 의미, 효 해석을 확인하세요." : "Toss six coins to see primary/changed hexagrams, trigram meanings, and line readings."}</p>
+      {mode === "album" &&
+        (days.length ? (
+          <div
+            className="album-list"
+            aria-label={ko ? "저장된 점괘" : "Saved readings"}
+          >
+            {days.map((d) => {
+              const f = readingFor(dailyTosses(d)).main.figure;
+              return (
+                <button
+                  key={d}
+                  aria-pressed={d === albumDay}
+                  onClick={() => setSelected(d)}
+                >
+                  <span>{formatDay(d, lang)}</span>
+                  <b>
+                    {f.nameHan} · {ko ? f.nameKo_long : f.titleEn}
+                  </b>
+                </button>
+              );
+            })}
           </div>
-          <div className="flex items-center gap-2">
-            <button onClick={() => setLang("ko")} className={`px-3 py-2 rounded-lg border ${lang==="ko" ? "bg-emerald-600 border-emerald-500" : "bg-slate-800 border-slate-700"}`} aria-pressed={lang==="ko"}>한국어</button>
-            <button onClick={() => setLang("en")} className={`px-3 py-2 rounded-lg border ${lang==="en" ? "bg-emerald-600 border-emerald-500" : "bg-slate-800 border-slate-700"}`} aria-pressed={lang==="en"}>English</button>
-            <button onClick={reset} className="px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700" aria-label="초기화">{lang==="ko" ? "초기화" : "Reset"}</button>
+        ) : (
+          <div className="empty-album">
+            <h2>
+              {ko ? "첫 장이 비어 있어요." : "Your first page is waiting."}
+            </h2>
+            <p>
+              {ko
+                ? "오늘의 점괘를 완성하면 이곳에 기록돼요."
+                : "Finish a daily reading and it will appear here."}
+            </p>
+            <button className="primary" onClick={() => switchMode("daily")}>
+              {ko ? "오늘의 점괘 열기" : "Open the daily table"}
+            </button>
           </div>
-        </header>
-
-        {/* Toss controls */}
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/40 p-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <button onClick={tossOnce} disabled={!canToss} className="px-4 py-2 rounded-lg bg-indigo-600 disabled:opacity-50">
-                {lang === "ko" ? "동전 던지기" : "Toss"} {lines.length}/6
+        ))}
+      {mode !== "album" && !complete && (
+        <section className="casting-table">
+          <div className="cast-left">
+            <p className="eyebrow">{ko ? "척전법" : "Three-coin oracle"}</p>
+            <h2>
+              {ko
+                ? "마음에 질문을 하나 떠올려 보세요."
+                : "Bring one question to the table."}
+            </h2>
+            <p>
+              {mode === "daily"
+                ? ko
+                  ? "오늘은 누구나 같은 괘를 받아요. 자정이 지나면 새로운 괘가 펼쳐져요."
+                  : "Everyone shares today’s six tosses. A new reading arrives tomorrow."
+                : ko
+                  ? "동전 세 닢을 여섯 번 던져 나만의 괘를 만들어요."
+                  : "Toss three fresh coins for each of the six lines."}
+            </p>
+            <Coins mask={masks.at(-1)} roll={roll} lang={lang} />
+            <div className="cast-actions">
+              <button className="primary" onClick={() => cast(false)}>
+                {ko ? "동전 세 닢 던지기" : "Toss three coins"}
               </button>
-              <div className="flex items-center gap-2">
-                {[0,1,2].map(i => <div key={i} className={`w-6 h-6 rounded-full grid place-items-center border border-slate-700 bg-slate-900 ${isFlipping ? "coin-spin" : ""}`}><span className="text-xs font-semibold">{tossHistory.at(-1)?.coins[i] ?? "H"}</span></div>)}
-              </div>
-            </div>
-            <div className="text-xs opacity-80">{lang==="ko" ? "완료율" : "Progress"}: {progress}%</div>
-          </div>
-          <div className="mt-3 h-2 bg-slate-800 rounded-full overflow-hidden">
-            <div className="h-full bg-emerald-600" style={{width: `${progress}%`}}/>
-          </div>
-        </div>
-
-        {/* Main layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {/* Left: Primary */}
-          <SectionCard
-            title={lang==="ko" ? "본괘" : "Primary"}
-            right={hexMain && (<Badge>No.{hexMain.no} {hexMain.nameHan} / {lang==="ko" ? hexMain.nameKo_long : hexMain.key}</Badge>)}
-          >
-            <HexagramPanel
-              lines={lines}
-              tossHistory={tossHistory}
-              hex={hexMain}
-              pair={pairMain}
-              lang={lang}
-              changingIdx={changingIdx}
-            />
-          </SectionCard>
-
-          {/* Right: Changed */}
-          <SectionCard
-            title={lang==="ko" ? "변화괘" : "Changed"}
-            right={hexChanged && (<Badge>No.{hexChanged.no} {hexChanged.nameHan} / {lang==="ko" ? hexChanged.nameKo_long : hexChanged.key}</Badge>)}
-          >
-            <HexagramPanel
-              lines={changedLines ?? []}
-              tossHistory={[]}
-              hex={hexChanged}
-              pair={pairChanged}
-              lang={lang}
-              changingIdx={[]}
-            />
-          </SectionCard>
-
-          {/* Sidebar summary */}
-          <div className="lg:col-span-1 space-y-4">
-            <div className="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sticky top-6">
-              <h3 className="font-semibold mb-2">{lang==="ko" ? "요약" : "Summary"}</h3>
-              {hexMain ? (
-                <>
-                  <div className="text-sm">
-                    <div className="opacity-80">{lang==="ko" ? "본괘" : "Primary"}</div>
-                    <div className="font-medium">No.{hexMain.no} {hexMain.nameHan} / {lang==="ko" ? hexMain.nameKo_long : hexMain.key}</div>
-                    <div className="text-xs opacity-90 mt-1">{lang==="ko" ? (hexMain.summary_ko ?? hexMain.theme_ko) : (hexMain.summary_en ?? hexMain.theme_en)}</div>
-                  </div>
-                  <hr className="my-3 border-slate-800" />
-                  {hexChanged ? (
-                    <div className="text-sm">
-                      <div className="opacity-80">{lang==="ko" ? "변화괘" : "Changed"}</div>
-                      <div className="font-medium">No.{hexChanged.no} {hexChanged.nameHan} / {lang==="ko" ? hexChanged.nameKo_long : hexChanged.key}</div>
-                      <div className="text-xs opacity-90 mt-1">{lang==="ko" ? (hexChanged.summary_ko ?? hexChanged.theme_ko) : (hexChanged.summary_en ?? hexChanged.theme_en)}</div>
-                    </div>
-                  ) : (
-                    <div className="text-xs opacity-70">{lang==="ko" ? "동전을 더 던지면 변화괘가 계산됩니다." : "Toss more to compute the changed hexagram."}</div>
-                  )}
-                </>
-              ) : (
-                <div className="text-xs opacity-70">{lang==="ko" ? "효를 모두 얻으면 요약이 표시됩니다." : "Summary appears after all six lines."}</div>
-              )}
+              <button className="secondary" onClick={() => cast(true)}>
+                {ko ? "한 번에 펼치기" : "Finish this cast"}
+              </button>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function HexagramPanel({
-  lines, tossHistory, hex, pair, lang, changingIdx
-}:{
-  lines: LineVal[];
-  tossHistory: TossRecord[];
-  hex: Hexa | null;
-  pair: { upper: string; lower: string } | null;
-  lang: "ko"|"en";
-  changingIdx: number[];
-}) {
-  const [tab, setTab] = useState<"overview"|"lines">("overview");
-  const has6 = lines.length === 6;
-
-  return (
-    <div className="space-y-3">
-      <div className="grid grid-rows-6 gap-1 border border-slate-800 rounded-xl p-3 bg-slate-950/40">
-        {[...Array(6)].map((_, idx) => {
-          const i = 5 - idx;
-          const v = typeof lines[i] === "number" ? (lines[i] as LineVal) : null;
-          const h = v !== null && changingIdx.includes(i);
-          return (
-            <div key={idx} className="flex justify-between items-center">
-              <LineGlyph v={v} highlight={h} />
-              <div className="flex items-center gap-1">
-                {tossHistory[i] ? (
-                  <div className="flex items-center gap-1">
-                    {tossHistory[i].coins.map((c, ci) => <Badge key={ci}>{c}</Badge>)}
-                  </div>
-                ) : <span className="text-xs opacity-50">&nbsp;</span>}
-              </div>
+          <aside className="cast-diagram">
+            <div className="diagram-label">
+              <b>{ko ? "괘가 그려지는 중" : "Your figure"}</b>
+              <span role="status">{masks.length} / 6</span>
             </div>
-          );
-        })}
-      </div>
-
-      {has6 && pair && (
-        <TrigramMeaningBox upperHan={pair.upper} lowerHan={pair.lower} lang={lang} />
+            <Lines values={masks.map(lineValue)} lang={lang} />
+            <small>
+              {ko
+                ? "초효부터 위로 쌓아 올려요."
+                : "The first line starts at the bottom."}
+            </small>
+          </aside>
+        </section>
       )}
-
-      <div className="flex items-center gap-2">
-        <button onClick={() => setTab("overview")} className={`px-3 py-1.5 rounded-lg border ${tab==="overview" ? "bg-slate-800 border-slate-700" : "border-transparent hover:border-slate-700"}`}>
-          {lang==="ko" ? "개요" : "Overview"}
-        </button>
-        <button onClick={() => setTab("lines")} className={`px-3 py-1.5 rounded-lg border ${tab==="lines" ? "bg-slate-800 border-slate-700" : "border-transparent hover:border-slate-700"}`}>
-          {lang==="ko" ? "효 해석" : "Line readings"}
-        </button>
-      </div>
-
-      {tab === "overview" ? (
-        <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-3">
-          {hex ? (
-            <>
-              <div className="text-sm font-medium">
-                <span className="mr-2">No.{hex.no}</span>
-                {hex.nameHan}
-                <span className="opacity-80"> / {lang==="ko" ? hex.nameKo_long : hex.key}</span>
-              </div>
-              <div className="text-xs mt-1 opacity-90">{lang==="ko" ? (hex.summary_ko ?? hex.image_ko) : (hex.summary_en ?? hex.image_en)}</div>
-              <div className="text-xs mt-1 opacity-90">{lang==="ko" ? hex.judgment_ko : hex.judgment_en}</div>
-            </>
-          ) : has6 && pair ? (
-            <div className="text-xs opacity-80">
-              {lang==="ko" ? (
-                <>데이터 키와 매칭되지 않았습니다. (상괘 {pair.upper} / 하괘 {pair.lower})</>
-              ) : (
-                <>Hexagram not found by key. (Upper {pair.upper} / Lower {pair.lower})</>
-              )}
-            </div>
-          ) : (
-            <div className="text-xs opacity-70">{lang==="ko" ? "효를 더 얻으면 내용이 채워집니다." : "Finish all lines to see details."}</div>
-          )}
-        </div>
-      ) : (
-        <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-3">
-          {hex ? (
-            <ul className="space-y-1 text-sm">
-              {(lang==="ko" ? hex.yao_ko : hex.yao_en).map((t, i) => {
-                const labelKO = ["초효","이효","삼효","사효","오효","상효"][i];
-                const labelEN = ["Line 1","Line 2","Line 3","Line 4","Line 5","Line 6"][i];
-                const isChange = changingIdx.includes(i);
-                return (
-                  <li key={i} className={`rounded-lg px-3 py-2 border ${isChange ? "border-emerald-600 bg-emerald-600/10" : "border-slate-800 bg-slate-900/30"}`}>
-                    <span className="font-medium mr-2">{lang==="ko" ? labelKO : labelEN}</span>
-                    <span className="opacity-90">{t}</span>
-                  </li>
-                );
-              })}
-            </ul>
-          ) : has6 ? (
-            <div className="text-xs opacity-80">{lang==="ko" ? "효 해석 데이터를 찾을 수 없습니다." : "No line readings for this key."}</div>
-          ) : (
-            <div className="text-xs opacity-70">{lang==="ko" ? "효를 더 얻으면 효 해석이 표시됩니다." : "Finish all lines to see line readings."}</div>
-          )}
-        </div>
+      {complete && (
+        <>
+          <Reading masks={masks} lang={lang} headingRef={heading} />
+          <div className="return-strip">
+            {mode === "daily" ? (
+              <>
+                <p>
+                  {ko
+                    ? "오늘의 괘를 점괘첩에 담았어요. 내일 다시 열어 오늘과 얼마나 맞았는지 돌아보세요."
+                    : "Today’s reading is in your album. Come back tomorrow to see how it fits in hindsight."}
+                </p>
+                <button className="secondary" onClick={() => openDay(day)}>
+                  {ko ? "점괘첩에서 보기" : "View in my album"}
+                </button>
+              </>
+            ) : mode === "free" ? (
+              <button className="primary" onClick={newFree}>
+                {ko ? "새로 던지기" : "Start a new cast"}
+              </button>
+            ) : (
+              shownDay && reflection(shownDay)
+            )}
+          </div>
+        </>
       )}
-    </div>
+      {mode === "free" && !complete && free.length > 0 && (
+        <button className="text-button" onClick={newFree}>
+          {ko ? "처음부터 다시 던지기" : "Start this cast over"}
+        </button>
+      )}
+      {mode === "daily" && past.count === 6 && (
+        <section className="yesterday">
+          <p className="eyebrow">
+            {ko ? "어제의 점괘" : "Yesterday’s reading"}
+          </p>
+          <button className="text-button" onClick={() => openDay(yesterday)}>
+            {formatDay(yesterday, lang)} · {ko ? "다시 읽기" : "Read it again"}
+          </button>
+          {reflection(yesterday)}
+        </section>
+      )}
+      {!durable && (
+        <p role="status" className="storage-note">
+          {ko
+            ? "기기에 저장할 수 없어 이 탭에서만 기록이 유지돼요."
+            : "Device storage is unavailable. This album lasts for this tab."}
+        </p>
+      )}
+      <footer>
+        <details>
+          <summary>
+            {ko ? "동전과 풀이에 관하여" : "About the coins and readings"}
+          </summary>
+          <p>
+            {ko
+              ? "앞면은 3, 뒷면은 2로 세요. 합이 6이나 9면 음양이 바뀌는 변효예요. 여섯 효를 아래에서 위로 읽어요. 오늘의 점괘는 기기의 현지 자정에 바뀌어요."
+              : "Heads count as three, tails as two. A total of six or nine changes polarity. Read the six lines from bottom to top. The daily table changes at local midnight."}
+          </p>
+          <p>
+            {ko
+              ? "효 풀이는 주역 원문과 제임스 레그의 1882년 영역본을 바탕으로 현대의 독자를 위해 새로 쓴 글이에요."
+              : "The line readings are contemporary reflections on the Zhouyi and James Legge’s 1882 edition."}{" "}
+            <a href="https://zh.wikisource.org/wiki/周易">周易</a> ·{" "}
+            <a href="https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16">
+              Legge
+            </a>
+          </p>
+        </details>
+      </footer>
+    </main>
   );
 }
